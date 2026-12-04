@@ -85,6 +85,12 @@ bun add -d sharp && node scripts/fetch-images.mjs
 Le script remplit `public/images/timeline/` et `src/data/timeline-image-sizes.json`. Une carte
 n'affiche une image que si son fichier est présent. Crédits : `/credits` et `docs/CREDITS.md`.
 
+## Guide produit et comparatif
+
+- `/frise/velo/guide`, `/frise/chaussettes/guide` (`?niveau=debutant|regulier|expert`) : profil technique ou simple,
+  taille, accessoires, mise en situation, durée de vie, modes de lecture. Règles écrites par l'équipe, pas une IA.
+- `/comparer` : tableau des produits.
+
 ## API
 
 - `GET /api/status`

@@ -10,6 +10,7 @@ import { basculer, empreinte, lireVotes, mesEpingles } from './etat'
 import * as html from './html'
 import { chargerImages, DOSSIER_IMAGES, lireCredits } from './images'
 import * as texte from './texte'
+import { guide, niveauDe } from './produit'
 
 const SITE = fileURLToPath(new URL('../site/', import.meta.url))
 const ANIM_MAX_MS = 6000 // la règle : toute commande répond en moins de 10 s
@@ -213,6 +214,21 @@ async function route(req: Request, adresse: string): Promise<Response> {
     return format === 'texte'
       ? reponseTexte(req, texte.credits(liste, ctx()))
       : reponseHtml(html.credits(c, base, liste))
+  }
+
+  if (page === 'frise' && segments.length === 3 && cible && segments[2] === 'guide') {
+    const n = trouverNotice(c, cible)
+    const niveau = niveauDe(url.searchParams.get('niveau'))
+    if (!n || !guide(n, niveau)) return absent(cible)
+    return format === 'texte'
+      ? reponseTexte(req, texte.pageGuide(ctx(), n, niveau))
+      : reponseHtml(html.pageGuide(c, base, n, niveau))
+  }
+
+  if (page === 'comparer' && segments.length === 1) {
+    return format === 'texte'
+      ? reponseTexte(req, texte.comparer(c, ctx()))
+      : reponseHtml(html.comparer(c, base))
   }
 
   if (page === 'ages' && segments.length === 1) {

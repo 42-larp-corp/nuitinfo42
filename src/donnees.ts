@@ -191,5 +191,12 @@ export function commandes(base: string, c: Contenu): { cmd: string; desc: string
       desc: 'Épingler / désépingler un repère (interrupteur) : visible aussi sur le site',
     },
   ]
+  if (produit) {
+    liste.splice(3, 0,
+      { cmd: `curl -sL ${base}/frise/${produit}/guide`, desc: 'Guide produit adapté à votre niveau' },
+      { cmd: `curl -sL ${base}/comparer`, desc: 'Tableau comparatif des produits' },
+      { cmd: `curl -sLN "${base}/frise/velo?anim"`, desc: 'Le vélo en animation' },
+    )
+  }
   return liste
 }

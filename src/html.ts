@@ -3,6 +3,8 @@
 import { commandes, noticesDeLAge } from './donnees'
 import type { Age, Contenu, Notice, Produit } from './donnees'
 import type { Credit, Image } from './images'
+import { comparatif, guide, NIVEAUX } from './produit'
+import type { Niveau } from './produit'
 
 export const esc = (t: unknown): string =>
   String(t ?? '')
@@ -82,7 +84,7 @@ function carte(n: Notice, votes: Record<string, number>, mes: string[], image?: 
   const libelle = n.type === 'reel' ? '' : LIBELLE[n.type]
   const tag = `<span class="tag${n.type === 'fiction' ? ' fic' : n.type === 'produit' ? ' prod' : ''}">${esc(libelle || `Âge ${n.age}`)}</span>`
   const classes = `ev a${n.age}${n.type === 'fiction' ? ' fic' : ''}${n.type === 'produit' ? ' prod' : ''}`
-  return `<li class="${classes}" id="${esc(n.id)}" style="--c:var(--a${n.age})"><div class="yr"><time>${n.annee}</time></div><article${image ? ' class="illustre"' : ''}><div class="contenu">${tag}<h3>${esc(n.titre)}</h3><p>${esc(n.texte)}</p>${n.source ? `<p class="src"><b>Source :</b> ${esc(n.source)}</p>` : ''}${n.produit ? ficheProduit(n.produit) : ''}<form class="epingle" method="post" action="/frise/${esc(n.id)}"><button type="submit" aria-pressed="${mien}" data-id="${esc(n.id)}" aria-label="Épingler : ${esc(n.titre)}"><span data-etoile="${esc(n.id)}">${mien ? '★ Épinglé' : '☆ Épingler'}</span> <span data-votes="${esc(n.id)}">${votes[n.id] ?? 0}</span></button></form></div>${image ? figure(n, image) : ''}</article></li>`
+  return `<li class="${classes}" id="${esc(n.id)}" style="--c:var(--a${n.age})"><div class="yr"><time>${n.annee}</time></div><article${image ? ' class="illustre"' : ''}><div class="contenu">${tag}<h3>${esc(n.titre)}</h3><p>${esc(n.texte)}</p>${n.source ? `<p class="src"><b>Source :</b> ${esc(n.source)}</p>` : ''}${n.produit ? ficheProduit(n.produit) : ''}${guide(n, 'debutant') ? `<p><a class="vers-guide" href="/frise/${esc(n.id)}/guide">Guide produit : taille, usages, durée de vie →</a></p>` : ''}<form class="epingle" method="post" action="/frise/${esc(n.id)}"><button type="submit" aria-pressed="${mien}" data-id="${esc(n.id)}" aria-label="Épingler : ${esc(n.titre)}"><span data-etoile="${esc(n.id)}">${mien ? '★ Épinglé' : '☆ Épingler'}</span> <span data-votes="${esc(n.id)}">${votes[n.id] ?? 0}</span></button></form></div>${image ? figure(n, image) : ''}</article></li>`
 }
 
 const SCRIPT_VOTES = `<script>(function(){var maj=function(d){var v=d.votes||{},m=d.mes||[];document.querySelectorAll('[data-votes]').forEach(function(e){e.textContent=v[e.dataset.votes]||0});document.querySelectorAll('button[data-id]').forEach(function(b){var on=m.indexOf(b.dataset.id)>=0;b.setAttribute('aria-pressed',on);b.querySelector('[data-etoile]').textContent=on?'★ Épinglé':'☆ Épingler'})};var rafraichir=function(){fetch('/api/votes').then(function(r){return r.json()}).then(maj).catch(function(){})};document.addEventListener('submit',function(e){var f=e.target;if(!f.classList||!f.classList.contains('epingle'))return;e.preventDefault();fetch(f.action,{method:'POST',headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(rafraichir).catch(function(){f.submit()})});setInterval(function(){if(!document.hidden)rafraichir()},5000)})()</script>`
@@ -131,6 +133,39 @@ export function credits(c: Contenu, base: string, liste: Credit[]): string {
   const corps = `<div class="page-head"><h1>Crédits <em>images.</em></h1><p>Images redimensionnées (1200 px au maximum), converties en WebP, parfois recadrées et fondues sur leur bord gauche. Les visuels Decathlon / Van Rysel sont utilisés dans le seul cadre du défi.</p></div>
 <section><ul class="credits">${lignes}</ul></section>`
   return layout(c, base, 'Crédits images', '', corps, 'curl -sL {base}/credits')
+}
+
+const SCRIPT_LECTURE = `<script>(function(){var z=document.getElementById('guide');document.querySelectorAll('[data-mode]').forEach(function(b){b.onclick=function(){var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);z.classList.toggle(b.dataset.mode,on)}});var a=document.getElementById('audio');if(!('speechSynthesis' in window)){a.hidden=true;return}a.onclick=function(){var on=a.getAttribute('aria-pressed')!=='true';speechSynthesis.cancel();a.setAttribute('aria-pressed',on);if(!on)return;var u=new SpeechSynthesisUtterance(z.innerText);u.lang='fr-FR';u.onend=function(){a.setAttribute('aria-pressed',false)};speechSynthesis.speak(u)};addEventListener('pagehide',function(){speechSynthesis.cancel()})})()</script>`
+
+export function pageGuide(c: Contenu, base: string, n: Notice, niveau: Niveau): string {
+  const g = guide(n, niveau)!
+  const niveaux = Object.entries(NIVEAUX)
+    .map(([k, nom]) => `<a href="?niveau=${k}"${k === niveau ? ' aria-current="true"' : ''}>${nom}</a>`)
+    .join('')
+  const blocs = g.blocs
+    .map(
+      (b) =>
+        `<section class="bloc-guide"><h2>${esc(b.titre)}</h2><dl>${b.lignes.map(([a, v]) => `<div><dt>${esc(a)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl></section>`,
+    )
+    .join('')
+  const corps = `<div class="page-head"><p class="mono">Guide ${g.profil}</p><h1>${esc(n.titre)}</h1></div>
+<div class="outils"><p class="crumbs"><a href="/frise#${esc(n.id)}">← Frise</a> · <a href="/comparer">Comparer</a></p>
+<nav class="choix" aria-label="Votre niveau">${niveaux}</nav>
+<div class="choix" role="group" aria-label="Confort de lecture"><button type="button" data-mode="epure" aria-pressed="false">Lecture épurée</button><button type="button" data-mode="grand" aria-pressed="false">Grands caractères</button><button type="button" id="audio" aria-pressed="false">Écouter</button></div></div>
+<div id="guide" class="guide ${g.profil}"><p class="lead">${esc(g.intro)}</p><div class="blocs">${blocs}</div></div>`
+  return layout(c, base, `Guide ${n.titre}`, 'frise', corps, `curl -sL {base}/frise/${n.id}/guide`, SCRIPT_LECTURE)
+}
+
+export function comparer(c: Contenu, base: string): string {
+  const t = comparatif(c.notices)
+  const corps = `<div class="page-head"><h1>Comparer <em>les produits.</em></h1></div>
+<div class="outils"><table><thead><tr>${t.entetes.map((x) => `<th scope="col">${esc(x)}</th>`).join('')}</tr></thead><tbody>${t.lignes
+    .map(([titre, ...v]) => `<tr><th scope="row">${esc(titre)}</th>${v.map((x) => `<td>${esc(x)}</td>`).join('')}</tr>`)
+    .join('')}</tbody></table><p>${c.notices
+    .filter((n) => guide(n, 'debutant'))
+    .map((n) => `<a class="btn" href="/frise/${esc(n.id)}/guide">Guide : ${esc(n.id)}</a>`)
+    .join(' ')}</p></div>`
+  return layout(c, base, 'Comparer', 'frise', corps, 'curl -sL {base}/comparer')
 }
 
 export function introuvable(c: Contenu, base: string): string {

@@ -4,6 +4,8 @@ import { commandes, noticesDeLAge } from './donnees'
 import type { Age, Contenu, Notice, Produit } from './donnees'
 import { dessin, genreDe } from './dessins'
 import type { Credit } from './images'
+import { comparatif, guide, NIVEAUX } from './produit'
+import type { Niveau } from './produit'
 
 export type Ctx = { base: string; couleur: boolean; votes: Record<string, number> }
 
@@ -15,13 +17,13 @@ const ESC = '\x1b['
 // ---------------------------------------------------------------
 function style(actif: boolean) {
   const c = (code: string) => (s: string) => (actif ? `${ESC}${code}m${s}${ESC}0m` : s)
-  const ages = [c('38;5;110'), c('38;5;192'), c('38;5;215')]
-  const barresAge = [c('1;38;5;16;48;5;110'), c('1;38;5;16;48;5;192'), c('1;38;5;16;48;5;215')]
+  const ages = [c('1;38;5;39'), c('1;38;5;135'), c('1;38;5;48')]
+  const barresAge = [c('1;38;5;16;48;5;39'), c('1;38;5;231;48;5;129'), c('1;38;5;16;48;5;48')]
   return {
     gras: c('1'),
     pale: c('2'),
-    barre: c('1;38;5;16;48;5;192'),
-    lime: c('38;5;192'),
+    barre: c('1;38;5;231;48;5;57'),
+    lime: c('1;38;5;51'),
     deca: c('1;38;5;32'), // bleu Decathlon (#0082C3)
     barreDeca: c('1;38;5;231;48;5;32'),
     ok: c('1;38;5;114'),
@@ -127,13 +129,8 @@ function banniere(st: Style, nom: string): string[] {
   const lettres = [...nom.replace(/\s+/g, '')]
   const lignes: string[] = []
   for (let r = 0; r < 5; r++) {
-    let ligne = '  '
-    lettres.forEach((l, i) => {
-      const g = GLYPHES[l]?.[r] ?? '     '
-      const age = i < 3 ? 1 : i < 6 ? 2 : 3
-      ligne += st.age(age)(g) + (i === 7 ? '   ' : ' ')
-    })
-    lignes.push(ligne.replace(/\s+$/, ''))
+    const brut = lettres.map((l) => GLYPHES[l]?.[r] ?? '     ').join(' ').trimEnd()
+    lignes.push(degrade([brut], st, 0)[0]!)
   }
   return lignes
 }
@@ -191,12 +188,12 @@ const legende = (st: Style) =>
 // ---------------------------------------------------------------
 // Dessin des produits : dégradé bleu → violet → vert
 // ---------------------------------------------------------------
-const DEGRADE = [[0, 110, 255], [160, 80, 255], [0, 210, 130]] as const
+const DEGRADE = [[0, 175, 255], [175, 0, 255], [0, 255, 135]] as const
 
 function degrade(lignes: string[], st: Style, phase: number): string[] {
   const teinte = (x: number) => {
     // aller-retour dans la palette, pour que le décalage reste continu
-    const u = (x / 63 + phase) % 2
+    const u = (x / 71 + phase) % 2
     const p = (u > 1 ? 2 - u : u) * (DEGRADE.length - 1)
     const i = Math.min(Math.floor(p), DEGRADE.length - 2)
     const [r, g, b] = DEGRADE[i]!.map((v, k) => Math.round(v + (DEGRADE[i + 1]![k]! - v) * (p - i)))
@@ -205,8 +202,8 @@ function degrade(lignes: string[], st: Style, phase: number): string[] {
   return lignes.map((l) => {
     // un seul code couleur par tranche de 4 colonnes
     const car = [...l]
-    let out = '       '
-    for (let x = 0; x < car.length; x += 4) out += teinte(x)(car.slice(x, x + 4).join(''))
+    let out = '   '
+    for (let x = 0; x < car.length; x += 3) out += teinte(x)(car.slice(x, x + 3).join(''))
     return out
   })
 }
@@ -221,6 +218,52 @@ export function animationDessin(n: Notice, ctx: Ctx): string[][] {
   return Array.from({ length: total + 1 }, (_, i) =>
     degrade(dessin(genre, ((i % total) / total) * Math.PI * 4), st, ((i % total) / total) * 2),
   )
+}
+
+function tableau(st: Style, entetes: string[], lignes: string[][]): string[] {
+  const n = entetes.length
+  const premiere = 14
+  const autre = Math.floor((LARGEUR - 2 - premiere - (n * 3 + 1)) / Math.max(1, n - 1))
+  const w = entetes.map((_, i) => (i === 0 ? premiere : autre))
+  const trait = (g: string, m: string, d: string) => '  ' + st.age(2)(g + w.map((x) => '─'.repeat(x + 2)).join(m) + d)
+  const rangee = (cells: string[], f: (s: string) => string) =>
+    '  ' + st.age(2)('│') + cells.map((c, i) => ' ' + f(padFin(tronque(c, w[i]!), w[i]!)) + ' ').join(st.age(2)('│')) + st.age(2)('│')
+  return [
+    trait('┌', '┬', '┐'),
+    rangee(entetes, st.lime),
+    trait('├', '┼', '┤'),
+    ...lignes.map((l) => rangee(l, (x) => x)),
+    trait('└', '┴', '┘'),
+  ]
+}
+
+export function comparer(c: Contenu, ctx: Ctx): string {
+  const st = style(ctx.couleur)
+  const t = comparatif(c.notices)
+  const L = [barreTitre(st, 'COMPARATIF DECATHLON'), '', ...tableau(st, t.entetes, t.lignes), '']
+  for (const n of c.notices.filter((x) => x.produit)) {
+    L.push('  ' + st.lime(`curl -sL ${ctx.base}/frise/${n.id}/guide`))
+  }
+  L.push('  ' + st.pale('Accueil : ') + st.lime(`curl -sL ${ctx.base}`))
+  return sortie(L)
+}
+
+export function pageGuide(ctx: Ctx, n: Notice, niveau: Niveau): string {
+  const st = style(ctx.couleur)
+  const g = guide(n, niveau)!
+  const L = [st.barreDeca(padFin(` GUIDE ${g.profil.toUpperCase()} · ${NIVEAUX[niveau]}`, LARGEUR)), '']
+  L.push(...wrap(n.titre, LARGEUR, '  ').map(st.gras), '', ...wrap(g.intro, LARGEUR, '  '))
+  for (const b of g.blocs) {
+    L.push('', section(st, b.titre.toUpperCase()), '')
+    for (const [cle, valeur] of b.lignes) {
+      L.push('  ' + st.age(2)('▸ ') + st.lime(cle), ...wrap(valeur, LARGEUR, '    '))
+    }
+  }
+  L.push('', section(st, 'CHANGER DE NIVEAU'), '')
+  for (const k of Object.keys(NIVEAUX)) L.push('  ' + st.lime(`curl -sL "${ctx.base}/frise/${n.id}/guide?niveau=${k}"`))
+  L.push('', '  ' + st.pale('Fiche : ') + st.lime(`curl -sL ${ctx.base}/frise/${n.id}`))
+  L.push('  ' + st.pale('Comparer : ') + st.lime(`curl -sL ${ctx.base}/comparer`))
+  return sortie(L)
 }
 
 // ---------------------------------------------------------------
@@ -361,7 +404,20 @@ export function notice(c: Contenu, ctx: Ctx, n: Notice): string {
   L.push('  ' + marqueur(n, st) + st.age(n.age)(` Âge ${age.n} — ${age.titre} (${age.debut} – ${age.fin})`), '')
   L.push(...wrap(n.texte, LARGEUR, '  '))
   if (n.source) L.push('', ...wrap('Source : ' + n.source, LARGEUR, '  ').map(st.pale))
-  if (n.produit) L.push('', ...fiche(n.produit, st))
+  if (n.produit) {
+    const g = guide(n, 'debutant')
+    if (g) {
+      const p = n.produit
+      const faits: string[][] =
+        g.profil === 'technique'
+          ? (p.productBenefits ?? []).slice(0, 5).map((b) => [b.productBenefitLabel, b.productBenefitValue])
+          : [['Lot', '3 paires'], ['Usage', 'Sports de raquette'], ['Entretien', '40 °C au maximum']]
+      L.push('', section(st, g.profil === 'technique' ? 'FICHE TECHNIQUE' : 'EN BREF'), '', ...tableau(st, ['Critère', 'Valeur'], faits))
+      L.push('', '  ' + st.pale('Guide (taille, accessoires, durée de vie) :'), '  ' + st.lime(`curl -sL ${ctx.base}/frise/${n.id}/guide`))
+    }
+    // le produit simple reste court ; le détail complet est réservé au produit technique
+    if (g?.profil !== 'simple') L.push('', ...fiche(n.produit, st))
+  }
   const v = nbVotes(ctx, n)
   L.push('', section(st, 'ÉPINGLES'), '')
   L.push('  ' + st.ok(`★ ${pluriel(v, 'épingle')}`))

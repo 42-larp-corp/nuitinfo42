@@ -1,75 +1,111 @@
-// Dessins des produits Decathlon pour le terminal, en caractères braille (UTF-8) :
-// chaque caractère porte 2 × 4 points, bien plus fin que l'ASCII classique.
+// Dessins des produits Decathlon pour le terminal, en blocs pleins (▀ ▄ █) :
+// deux « pixels » par caractère, lisibles dans tous les terminaux UTF-8.
 // Les formes sont tracées par le code : les rayons des roues peuvent donc tourner (?anim).
 
-const COLS = 64
-const ROWS = 16
+const W = 72
+const H = 32
 type Point = [number, number]
 
 function toile() {
-  const grille = Array.from({ length: ROWS }, () => new Array<number>(COLS).fill(0))
-  const BITS = [[1, 8], [2, 16], [4, 32], [64, 128]]
-  const point = (x: number, y: number) => {
-    const px = Math.round(x)
-    const py = Math.round(y)
-    if (px < 0 || py < 0 || px >= COLS * 2 || py >= ROWS * 4) return
-    grille[py >> 2]![px >> 1]! |= BITS[py & 3]![px & 1]!
+  const px = Array.from({ length: H }, () => new Array<boolean>(W).fill(false))
+  const point = (x: number, y: number, v = true) => {
+    const i = Math.round(x)
+    const j = Math.round(y)
+    if (i >= 0 && j >= 0 && i < W && j < H) px[j]![i] = v
   }
-  const ligne = ([x1, y1]: Point, [x2, y2]: Point) => {
-    const n = Math.max(1, Math.ceil(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1))))
-    for (let i = 0; i <= n; i++) point(x1 + ((x2 - x1) * i) / n, y1 + ((y2 - y1) * i) / n)
+  const ligne = ([x1, y1]: Point, [x2, y2]: Point, gras = false) => {
+    const n = Math.max(1, Math.ceil(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1)) * 2))
+    for (let i = 0; i <= n; i++) {
+      const x = x1 + ((x2 - x1) * i) / n
+      const y = y1 + ((y2 - y1) * i) / n
+      point(x, y)
+      if (gras) point(x + 1, y)
+    }
   }
-  const trace = (...p: Point[]) => p.slice(1).forEach((b, i) => ligne(p[i]!, b))
-  const cercle = ([cx, cy]: Point, r: number) => {
-    for (let a = 0; a < 360; a += 1) point(cx + r * Math.cos((a * Math.PI) / 180), cy + r * Math.sin((a * Math.PI) / 180))
+  const anneau = ([cx, cy]: Point, rMin: number, rMax: number) => {
+    for (let y = 0; y < H; y++)
+      for (let x = 0; x < W; x++) {
+        const d = Math.hypot(x - cx, y - cy)
+        if (d >= rMin && d <= rMax) px[y]![x] = true
+      }
   }
-  const lignes = () =>
-    grille.map((l) => l.map((b) => (b ? String.fromCodePoint(0x2800 + b) : ' ')).join('').trimEnd())
-  return { trace, cercle, lignes }
+  // remplit un polygone ; v = false pour découper des rayures
+  const plein = (p: Point[], v = true) => {
+    for (let y = 0; y < H; y++)
+      for (let x = 0; x < W; x++) {
+        let dedans = false
+        for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
+          const [xi, yi] = p[i]!
+          const [xj, yj] = p[j]!
+          if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) dedans = !dedans
+        }
+        if (dedans) px[y]![x] = v
+      }
+  }
+  const lignes = () => {
+    const out: string[] = []
+    for (let y = 0; y < H; y += 2) {
+      let l = ''
+      for (let x = 0; x < W; x++) {
+        const haut = px[y]![x]
+        const bas = px[y + 1]![x]
+        l += haut && bas ? '█' : haut ? '▀' : bas ? '▄' : ' '
+      }
+      out.push(l.trimEnd())
+    }
+    while (out.length && !out[0]) out.shift()
+    while (out.length && !out.at(-1)) out.pop()
+    return out
+  }
+  return { point, ligne, anneau, plein, lignes }
 }
 
 // angle : rotation des roues, en radians
 function velo(angle: number): string[] {
   const t = toile()
-  const arriere: Point = [28, 43]
-  const avant: Point = [99, 43]
+  const arriere: Point = [14, 20]
+  const avant: Point = [56, 20]
   for (const roue of [arriere, avant]) {
-    t.cercle(roue, 20)
-    t.cercle(roue, 18) // pneu large de gravel
-    t.cercle(roue, 2)
-    for (let i = 0; i < 6; i++) {
-      const a = angle + (i * Math.PI) / 3
-      t.trace(roue, [roue[0] + 17 * Math.cos(a), roue[1] + 17 * Math.sin(a)])
+    t.anneau(roue, 9.4, 11.6) // pneu large de gravel
+    t.anneau(roue, 0, 1.8)
+    for (let i = 0; i < 4; i++) {
+      const a = angle + (i * Math.PI) / 2 + 0.4
+      t.ligne(roue, [roue[0] + 8 * Math.cos(a), roue[1] + 8 * Math.sin(a)])
     }
   }
-  const pedalier: Point = [58, 46]
-  const selle: Point = [49, 17]
-  const direction: Point = [86, 18]
-  t.trace(arriere, pedalier, selle, arriere) // bases, tube de selle, haubans
-  t.trace(selle, direction, pedalier) // tube supérieur et diagonal
-  t.trace([85, 14], direction, avant) // douille et fourche
-  t.trace(selle, [47, 10])
-  t.trace([40, 9], [55, 9], [52, 11], [43, 11], [40, 9]) // selle
-  t.trace([85, 14], [94, 11], [100, 13], [102, 18], [99, 22], [94, 22]) // cintre route
-  t.cercle(pedalier, 6)
-  const p = angle / 2
-  const pied: Point = [pedalier[0] + 10 * Math.cos(p), pedalier[1] + 10 * Math.sin(p)]
-  t.trace(pedalier, pied)
-  t.trace([pied[0] - 3, pied[1]], [pied[0] + 3, pied[1]])
+  const pedalier: Point = [31, 22]
+  const selle: Point = [26, 7]
+  const direction: Point = [48, 7]
+  t.ligne(arriere, pedalier, true)
+  t.ligne(arriere, selle, true)
+  t.ligne(pedalier, selle, true)
+  t.ligne(selle, direction, true)
+  t.ligne(pedalier, direction, true)
+  t.ligne(direction, avant, true)
+  t.ligne(selle, [25, 3], true)
+  t.plein([[20, 1.5], [32, 1.5], [32, 3.5], [20, 3.5]]) // selle
+  t.ligne(direction, [47, 3], true)
+  t.ligne([47, 3], [55, 3], true) // cintre route
+  t.ligne([55, 3], [57, 6], true)
+  t.ligne([57, 6], [53, 9], true)
+  t.anneau(pedalier, 2.4, 3.8)
+  const p = angle
+  const pied: Point = [pedalier[0] + 6 * Math.cos(p), pedalier[1] + 6 * Math.sin(p)]
+  t.ligne(pedalier, pied)
+  t.ligne([pied[0] - 2, pied[1]], [pied[0] + 2, pied[1]])
   return t.lignes()
 }
 
-// Trois chaussettes hautes (le lot de trois)
+// Trois chaussettes hautes (le lot de trois), à rayures
 function chaussettes(): string[] {
   const t = toile()
-  for (const x of [8, 48, 88]) {
+  for (const x of [2, 26, 50]) {
     const p = (dx: number, y: number): Point => [x + dx, y]
-    t.trace(p(0, 2), p(16, 2), p(16, 38), p(28, 48), p(32, 54), p(29, 60), p(22, 62), p(14, 61), p(2, 50), p(0, 44), p(0, 2))
-    for (const y of [5, 8, 11]) t.trace(p(1, y), p(15, y)) // bord-côte
-    t.trace(p(0, 17), p(16, 17))
-    t.trace(p(0, 21), p(16, 21))
-    t.trace(p(1, 40), p(7, 43), p(10, 48), p(9, 55)) // talon
-    t.trace(p(21, 61), p(23, 54), p(29, 50)) // pointe
+    t.plein([p(0, 0), p(11, 0), p(11, 18), p(18, 23), p(20, 27), p(17, 31), p(11, 31), p(2, 26), p(0, 21)])
+    for (const y of [3, 8, 11]) t.plein([p(-1, y - 0.5), p(12, y - 0.5), p(12, y + 0.5), p(-1, y + 0.5)], false) // rayures
+    // talon et pointe renforcés, détachés par une couture
+    for (let i = 0; i <= 6; i++) t.point(x + 5 - i * 0.7, 20 + i, false)
+    for (let i = 0; i <= 7; i++) t.point(x + 15 - i * 0.2, 23 + i, false)
   }
   return t.lignes()
 }
