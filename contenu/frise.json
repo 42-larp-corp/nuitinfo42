@@ -1,0 +1,100 @@
+[
+  {
+    "id": "iphone",
+    "annee": 2007,
+    "titre": "Le premier iPhone",
+    "texte": "Téléphone, lecteur de musique et navigateur Internet dans un seul appareil à écran tactile : le smartphone devient l’objet du quotidien.",
+    "source": "Apple, présentation du 9 janvier 2007"
+  },
+  {
+    "id": "lhc",
+    "annee": 2008,
+    "titre": "Le LHC démarre",
+    "texte": "Le 10 septembre, un premier faisceau de particules circule dans l’accélérateur de 27 km du CERN, prélude à la découverte du boson de Higgs en 2012.",
+    "source": "CERN"
+  },
+  {
+    "id": "crispr",
+    "annee": 2012,
+    "titre": "CRISPR-Cas9, des ciseaux génétiques",
+    "texte": "Jennifer Doudna et Emmanuelle Charpentier montrent qu’on peut programmer une protéine pour couper l’ADN à un endroit choisi. Elles reçoivent le prix Nobel de chimie en 2020.",
+    "source": "Jinek et al., Science, 2012"
+  },
+  {
+    "id": "alexnet",
+    "annee": 2012,
+    "titre": "AlexNet gagne ImageNet",
+    "texte": "Un réseau de neurones profond écrase la concurrence en reconnaissance d’images. Le deep learning sort des laboratoires.",
+    "source": "Krizhevsky, Sutskever, Hinton, 2012"
+  },
+  {
+    "id": "alphago",
+    "annee": 2016,
+    "titre": "AlphaGo bat Lee Sedol",
+    "texte": "Au jeu de go, réputé hors de portée des machines, le programme de DeepMind s’impose 4 parties à 1 face à l’un des meilleurs joueurs du monde.",
+    "source": "DeepMind, mars 2016"
+  },
+  {
+    "id": "transformer",
+    "annee": 2017,
+    "titre": "L’architecture Transformer",
+    "texte": "Un article de chercheurs de Google propose un modèle fondé sur l’attention. Il devient la base des grands modèles de langage.",
+    "source": "Vaswani et al., « Attention Is All You Need »"
+  },
+  {
+    "id": "alphafold",
+    "annee": 2020,
+    "titre": "AlphaFold prédit les protéines",
+    "texte": "AlphaFold 2 atteint une précision proche de l’expérience au concours CASP14, et ouvre une nouvelle ère pour la biologie structurale.",
+    "source": "DeepMind, CASP14"
+  },
+  {
+    "id": "chatgpt",
+    "annee": 2022,
+    "titre": "ChatGPT ouvre l’IA au grand public",
+    "texte": "Lancé le 30 novembre, l’assistant d’OpenAI atteint des millions d’utilisateurs en quelques semaines.",
+    "source": "OpenAI"
+  },
+  {
+    "id": "nobel-ia",
+    "annee": 2024,
+    "titre": "Un Nobel pour l’IA en chimie",
+    "texte": "Demis Hassabis et John Jumper (AlphaFold) partagent le prix Nobel de chimie avec David Baker, pour la conception de protéines par ordinateur.",
+    "source": "Fondation Nobel, 2024"
+  },
+  {
+    "id": "assistant-medical",
+    "annee": 2029,
+    "titre": "L’assistant médical de village",
+    "texte": "Des centres de santé isolés disposent d’un assistant qui aide à trier, expliquer et orienter, toujours supervisé par un soignant.",
+    "fiction": true
+  },
+  {
+    "id": "reseau-electrique",
+    "annee": 2033,
+    "titre": "Le réseau électrique qui s’ajuste",
+    "texte": "Un réseau pilote en temps réel production solaire, éolienne et stockage, avec une consommation d’énergie de l’IA elle-même plafonnée et publique.",
+    "fiction": true
+  },
+  {
+    "id": "ecole-sur-mesure",
+    "annee": 2038,
+    "titre": "L’école sur mesure",
+    "texte": "Chaque élève avance à son rythme avec un tuteur numérique ; l’enseignant garde la main sur le sens et le cadre.",
+    "fiction": true
+  },
+  {
+    "id": "modeles-ouverts",
+    "annee": 2042,
+    "titre": "Les modèles ouverts et auditables",
+    "texte": "Les grands modèles d’intérêt public sont documentés, audités et librement réutilisables : chacun peut vérifier comment une décision a été aidée.",
+    "fiction": true
+  },
+  {
+    "id": "carnet-savoirs",
+    "annee": 2046,
+    "titre": "Le carnet de savoirs commun",
+    "texte": "Une mémoire collective ouverte relie les générations : ce qu’on apprend est déposé, sourcé, et retrouvable par tous.",
+    "fiction": true
+  }
+]

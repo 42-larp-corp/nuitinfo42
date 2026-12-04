@@ -1,0 +1,5202 @@
+{
+  "freshness": {
+    "loaderUpdateDate": "2026-11-16T13:23:34.987Z",
+    "expiryDate": null
+  },
+  "supermodelId": "342976",
+  "availableColors": [
+    {
+      "channels": [
+        "APP",
+        "CUBE_IN_STORE",
+        "ULTIMATE",
+        "WEB",
+        "WEB_VAN_RYSEL"
+      ],
+      "values": [
+        {
+          "id": "296",
+          "label": "beige crème",
+          "hexa": "#DECDBB"
+        }
+      ]
+    }
+  ],
+  "availableOnline": true,
+  "brandId": "2140",
+  "brandLabel": "VAN RYSEL",
+  "brandLogoId": "75119",
+  "brandLogoUrl": "https://contents.mediadecathlon.com/b75119/k$31a9e2345c80a290a400f280a2701c33/picture.jpg",
+  "brandType": "passion",
+  "brandUrl": "brands/van-rysel",
+  "careSymbols": [
+    {
+      "careSymbolId": "11",
+      "careSymbolLabel": "Ne pas laver.",
+      "careSymbolPicto": "82495"
+    },
+    {
+      "careSymbolId": "13",
+      "careSymbolLabel": "Ne pas nettoyer à sec.",
+      "careSymbolPicto": "82499"
+    },
+    {
+      "careSymbolId": "19",
+      "careSymbolLabel": "Ne pas repasser.",
+      "careSymbolPicto": "82507"
+    },
+    {
+      "careSymbolId": "23",
+      "careSymbolLabel": "Ne pas sécher en sèche-linge à tambour rotatif.",
+      "careSymbolPicto": "82506"
+    },
+    {
+      "careSymbolId": "30",
+      "careSymbolLabel": "Blanchiment exclu.",
+      "careSymbolPicto": "82498"
+    }
+  ],
+  "careInstructions": [
+    {
+      "id": "209",
+      "name": "Après le lavage, frottez avec un chiffon sec pour éliminer toute trace d'humidité. Lubrifiez la transmission et rangez le vélo dans un endroit frais et sec, à l'abri des produits corrosifs et de l'air salin."
+    }
+  ],
+  "catchline": "En quête de liberté et de nature?\nSa transmission SRAM Apex mécanique 12 vitesses, ses pneus en 45mm de large et ses freins à disques hydrauliques vous porteront hors des sentiers battus en sécurité.",
+  "categories": [
+    "116e7832-4d93-451b-a3b4-21f2a83c8594",
+    "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+    "8c465bb8-cff9-4502-9e08-164f112c1be2",
+    "24665f30-91da-41be-9f2c-36c0724be9e9",
+    "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+    "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+    "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+    "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+    "e5c58ee9-cdb8-492a-9e8d-793714146794",
+    "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+    "4b31c5e8-c314-425a-9326-79f7d7001b49",
+    "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+    "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+    "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+    "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+    "ae13b907-169c-4b3d-af3b-007de3e9107f",
+    "24972f0a-ed13-488f-a2b7-bdec852a660e",
+    "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+    "718108a4-5782-42fc-b023-4d62a4f30c5d",
+    "a93332d0-9c1d-4521-b841-cceb7632eaee",
+    "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+    "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+    "f063724e-ab88-4b86-a503-08a274221335",
+    "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+    "55f8066b-150f-48b7-9d3d-78c46c69c386",
+    "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+    "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+    "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+    "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+    "810ef315-0499-4061-8dc1-5f9951924b58",
+    "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+    "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+    "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+    "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+    "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+    "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+    "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+    "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+    "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+    "0c5feec0-9359-4526-8fd3-37686a350d29",
+    "6115f2a0-698b-492f-9acb-4c0442822c8e",
+    "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+    "381ca5b0-ba97-4805-af94-c3848f546037",
+    "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+    "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+    "882ddd60-7c5f-4863-adff-e55198db8c09",
+    "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+    "60d7587c-243e-4c87-8e40-06861fe3234e",
+    "e7462f80-13af-460b-b137-8822dda3b98c",
+    "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+    "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+    "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+    "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+    "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+  ],
+  "categoriesNames": [
+    [
+      "Tous les sports"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Vélos de Route & Gravel"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Vélos de Route & Gravel",
+      "Vélos Gravel"
+    ],
+    [
+      "Boutiques"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques vélo"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques vélo",
+      "Mobilité"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques vélo",
+      "Mobilité",
+      "Vélo route"
+    ],
+    [
+      "Bons plans & prix justes"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans homme"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Vélos de Route & Gravel",
+      "Vélos Endurance"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans sports"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans sports",
+      "Bons plans cycle & mobilité"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans sports",
+      "Bons plans cycle & mobilité",
+      "Bons plans vélos"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans sports",
+      "Bons plans cycle & mobilité",
+      "Bons plans vélos",
+      "Bons plans vélo route"
+    ],
+    [
+      "Boutiques",
+      "Opérations du moment"
+    ],
+    [
+      "Boutiques",
+      "Opérations du moment",
+      "C'est le printemps"
+    ],
+    [
+      "Boutiques",
+      "Opérations du moment",
+      "C'est le printemps",
+      "Balade en extérieur"
+    ],
+    [
+      "Boutiques",
+      "Opérations du moment",
+      "C'est le printemps",
+      "Balade en extérieur",
+      "VTT"
+    ],
+    [
+      "Equipements & loisirs"
+    ],
+    [
+      "Equipements & loisirs",
+      "Cyclisme"
+    ],
+    [
+      "Equipements & loisirs",
+      "Cyclisme",
+      "Vélos adulte"
+    ],
+    [
+      "Equipements & loisirs",
+      "Cyclisme",
+      "Vélos adulte",
+      "Gravel"
+    ],
+    [
+      "Boutiques",
+      "App"
+    ],
+    [
+      "Boutiques",
+      "App",
+      "Meilleures ventes"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Vélos de Route & Gravel",
+      "Vélos Gravel",
+      "Vélos Gravel Homme"
+    ],
+    [
+      "Marques"
+    ],
+    [
+      "Marques",
+      "Van Rysel"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Vélos Van Rysel"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Vélos Van Rysel",
+      "Vélos Gravel Van Rysel"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Terrains de jeu"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Terrains de jeu",
+      "Gravel"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Vélos"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Marques Vélo"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Boutique vélo"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Boutique vélo",
+      "Bikepacking"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Boutique vélo",
+      "Bikepacking",
+      "Vélos Bikepacking"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Vélos",
+      "Vélos Gravel"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans équipements"
+    ],
+    [
+      "Bons plans & prix justes",
+      "Bons plans",
+      "Bons plans équipements",
+      "Vélos & mobilité urbaine"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques vélo",
+      "Offre accessoires"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques vélo",
+      "Offre accessoires",
+      "OP -15%: Vélos"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques services"
+    ],
+    [
+      "Boutiques",
+      "Boutiques sport",
+      "Boutiques services",
+      "Produits financement"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Route et Gravel"
+    ],
+    [
+      "Tous les sports",
+      "Vélo route",
+      "Route et Gravel",
+      "Gravel"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Lignes produits"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Lignes produits",
+      "EDR"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Marques Vélo",
+      "Van Rysel"
+    ],
+    [
+      "Marques",
+      "Van Rysel",
+      "Vélos Van Rysel",
+      "Vélos Gravel Van Rysel",
+      "Van Rysel GRVL"
+    ],
+    [
+      "Tous les sports",
+      "Vélo Cyclisme",
+      "Vélos",
+      "Vélos homme"
+    ]
+  ],
+  "categoryLocationTriggers": [
+    "Tous les sports",
+    "Vélo route",
+    "Vélos de Route & Gravel",
+    "Vélos Gravel",
+    "Boutiques",
+    "Boutiques sport",
+    "Boutiques vélo",
+    "Mobilité",
+    "Bons plans & prix justes",
+    "Bons plans",
+    "Bons plans homme",
+    "Vélos Endurance",
+    "Bons plans sports",
+    "Bons plans cycle & mobilité",
+    "Bons plans vélos",
+    "Bons plans vélo route",
+    "Opérations du moment",
+    "C'est le printemps",
+    "Balade en extérieur",
+    "VTT",
+    "Equipements & loisirs",
+    "Cyclisme",
+    "Vélos adulte",
+    "Gravel",
+    "App",
+    "Meilleures ventes",
+    "Vélos Gravel Homme",
+    "Marques",
+    "Van Rysel",
+    "Vélos Van Rysel",
+    "Vélos Gravel Van Rysel",
+    "Terrains de jeu",
+    "Vélo Cyclisme",
+    "Vélos",
+    "Marques Vélo",
+    "Boutique vélo",
+    "Bikepacking",
+    "Vélos Bikepacking",
+    "Bons plans équipements",
+    "Vélos & mobilité urbaine",
+    "Offre accessoires",
+    "OP -15%: Vélos",
+    "Boutiques services",
+    "Produits financement",
+    "Route et Gravel",
+    "Lignes produits",
+    "EDR",
+    "Van Rysel GRVL",
+    "Vélos homme"
+  ],
+  "commercialProductNature": {
+    "id": "81",
+    "label": "gravel"
+  },
+  "communicationWeight": "11.3 kg",
+  "description": "<p>Notre nouvelle gamme de vélos gravel avec cadre aluminium a été conçue pour vous apporter un maximum de confort et de plaisir pour vos sorties régulières.</p>",
+  "designedFor": "Notre nouvelle gamme de vélos gravel avec cadre aluminium a été conçue pour vous apporter un maximum de confort et de plaisir pour vos sorties régulières.",
+  "eligible": true,
+  "functionalities": [
+    {
+      "functionalityTitle": "LA GAMME GRAVEL AF",
+      "functionalityValue": "Le gravel AF est le nouveau vélo que nous avons développé pour vos sorties régulières en gravel et vos premières aventures en bikepacking. Si vous recherchez le plaisir et l'évasion, ce vélo est fait pour vous.\n\nLa géométrie a été améliorée afin de rendre le vélo plus confortable et polyvalent. Vous pourrez ainsi monter des pneus jusqu'à 50 de large (en 700 !) pour vous aventurer sur les petits chemins sinueux en quête de toujours plus de sensations et de liberté."
+    },
+    {
+      "functionalityTitle": "CADRE ALUMINIUM PERFORMANT ET CONFORTABLE",
+      "functionalityValue": "Le cadre du GRVL AF est en aluminium 6061 double épaisseur afin de réduire son poids et améliorer sa nervosité, ce qui en fait un vélo particulièrement joueur.\nSa géométrie a été adaptée pour avoir une position confortable adaptée au gravel.\n\nLe cadre accepte des pneus jusqu'à 50mm de section.\nLe poids du cadre est de 1870gr en taille M."
+    },
+    {
+      "functionalityTitle": "FOURCHE CARBONE",
+      "functionalityValue": "La fourche du GRVL AF est en carbone pour la rigidité et le dynamisme, avec un pivot aluminium pour garantir la robustesse.\nTrois inserts latéraux permettent de fixer des sacoches ou portes bidons additionnels pour partir à l'aventure.\nLa fourche accepte des pneus jusqu'à 50mm de section.\n\nLe cadre et la fourche sont compatibles avec garde boue et porte bagage."
+    },
+    {
+      "functionalityTitle": "POSTE DE PILOTAGE : CINTRE ET POTENCE",
+      "functionalityValue": "Le cintre du GRVL AF est en aluminium 6061 T6 de 31.8mm de diamètre.\nLe flare de 16º est idéal pour la pratique du gravel afin de garder une position confortable et une bonne maniabilité du vélo.\nLargeur du cintre selon les tailles de vélo : \nXS - 400 mm\nS - 420 mm\nM/L - 440 mm\nXL - 460 mm\nLe reach est de 70mm et le drop 130mm.\n\nLa potence est en Aluminium 6061 T6 7º/-7º\nLongueur de potence selon la taille du vélo :\nXS - 60 mm\nS - 70 mm\nM - 80 mm\nL - 90 mm\nXL - 100 mm"
+    },
+    {
+      "functionalityTitle": "TRANSMISSION SRAM APEX 1x12 VITESSES",
+      "functionalityValue": "Ce vélo est équipé d'une transmission SRAM APEX mono plateau et 12 vitesses.\nShifter SRAM Apex 1x12\nPédalier SRAM Apex 1 D1 DUB WIDE 40T\nLongueur de manivelle : \nXS/S - 165 mm\nM/L - 172,5 mm\nXL - 175 mm\nDérailleur arrière SRAM Apex 12 XPLR D1\nCassette SRAM APEX XPLR PG-1231 - 12S - 11/44T\nChaîne SRAM APEX D1 12S - 114 links\nBoîtier de pédalier BSA 68mm \nSRAM DUB ROAD WIDE"
+    },
+    {
+      "functionalityTitle": "FREINAGE HYDRAULIQUE A DISQUES",
+      "functionalityValue": "Freins hydrauliques SRAM Apex D1 Flatmount\nDisques avant / arrière SRAM paceline 160mm centerlock\nLeviers de freins SRAM Apex D1\nPads Sram Steel-backed organic\n\nL'actionnement simultané de deux patins combinés à des possibilités de réglages très fin permettent un freinage puissant et précis."
+    },
+    {
+      "functionalityTitle": "ROUES ALUMINIUM ADAPTEES A LA PRATIQUE OFFROAD",
+      "functionalityValue": "Jantes aluminium 6069\nLargeur interne 27mm\nLargeur externe 31,4mm\nHauteur de jante 19mm\n28 rayons\nMoyeu centerlock\nAxe traversant avant 12x100mm M12x1.5\nAxe traversant arrière 12x142mm M12.x1.5\nTubeless ready (kit non fourni)\nRoues compatibles avec des pneus d'une largeur minimum de 35 mm et maximum 50 mm.\nPoids des roues 1877g"
+    },
+    {
+      "functionalityTitle": "PNEUS HUTCHINSON TOUAREG POLYVALENTS",
+      "functionalityValue": "Pneus Hutchinson Touareg 45x700mm\nPoids 590g par pneu.\n\nPression en chambre à air :\nmini : 2,5 bar / 38 psi\nmaxi : 3.5 bar / 51 psi\n\nLes pneus sont montés en chambre à air, mais avec la possibilité de les passer en tubeless avec les valves ref 8551979 et le liquide préventif ref 8363393."
+    },
+    {
+      "functionalityTitle": "POSITION",
+      "functionalityValue": "Selle DECATHLON CONFORT 30º\nLargeur :155 mm\nLongueur : 250 mm\nChariot acier\n\nTige de selle B'TWIN Aluminium 6061 T6\nDiamètre : 27,2 mm\nHauteur : \nXS/S : 300 mm\nM/L/XL : 350 mm\n\nLe flex naturel de la tige de selle permis par son diamètre de 27,2 permet de filtrer les vibrations et les chocs pour plus de confort"
+    },
+    {
+      "functionalityTitle": "LES PETITES CHOSES À SAVOIR CONCERNANT LE GRVL AF",
+      "functionalityValue": "Votre GRVL AF est livré avec une boîte comprenant :\n- Des pédales plates, nous conseillons l'usage de pédales automatiques afin de pouvoir exploiter pleinement les qualités de ce vélo\n- 2 cales de frein \n- 1 sonnette\n- 1 éclairage avant et arrière\n- 1 clé dynamométrique\n- 1 tube de graisse pour tige de selle"
+    },
+    {
+      "functionalityTitle": "POIDS DU VELO",
+      "functionalityValue": "Cette configuration avec la transmission SRAM Apex pèse approximativement :\nXS : 10,50 Kg\nS : 10,70 Kg\nM : 10,88 Kg\nL : 10,95 Kg\nXL: 10,98 Kg\n\nLa charge maximale (utilisateur + chargement) est de 110kg quelle que soit la taille du vélo."
+    },
+    {
+      "functionalityTitle": "CONSEILS D'ENTRETIEN",
+      "functionalityValue": "Nous vous recommandons de ne pas utiliser de jet haute pression lorsque vous lavez votre vélo gravel afin de ne pas le dégrader. \nNous vous conseillons de nettoyer votre Gravel  après chaque sortie, et en particulier après avoir affronté un terrain particulièrement boueux ou poussiéreux. \nPar ailleurs, pensez à vérifier la pression de vos pneus ainsi que l'efficacité de vos freins avant chacune de vos sorties."
+    },
+    {
+      "functionalityTitle": "PROTECTION DU CADRE",
+      "functionalityValue": "Dans le cadre d'une utilisation de sacoches ou autres accessoires, vous pouvez utiliser les stickers de protection transparents suivants : 8486947.\nRésistent aux différences de témpératures, à l'eau, aux déchirures et aux UV."
+    },
+    {
+      "functionalityTitle": "CHOISIR LA TAILLE DE MON VELO",
+      "functionalityValue": "Le choix de la taille d'un vélo dépend de votre taille, mais également de votre morphologie (longueur des jambes et amplitude des bras).\nSi vous êtes entre 2 tailles, en prenant la plus petite, vous aurez une position plus confortable et plus maniable sur les chemins gravel.\nXS : 154 - 165 cm\nS : 165 - 173 cm\nM : 173 - 180 cm\nL : 180 - 188 cm\nXL : 188 - 200 cm"
+    }
+  ],
+  "genders": [
+    {
+      "genderId": "2",
+      "genderLabel": "HOMME"
+    }
+  ],
+  "genderSuitabilities": [
+    {
+      "id": "ce2a414a-9657-4ed2-8645-036d8f19906b",
+      "name": "Homme"
+    }
+  ],
+  "guarantee": "2\nGarantie à vie pour le cadre, 5 ans pour la fourche carbone, 2 ans pour la peinture et composants.",
+  "isOnlyInStores": false,
+  "isSupermodelAvailable": true,
+  "labTests": "Pour valider ce vélo Gravel nous avons réalisé de nombreux test en laboratoires et sur les routes et chemins\nTESTS EN LABORATOIRE Norme ISO 4210: RIGIDITE LATERALE, ABSORPTION FRONTALE DE LA FOURCHE, CONFORT (GEOMETRIE)\nTESTS TERRAINS : LONGUES DUREES, RANDO GRAVEL, de nombreuses sorties sur tous les types de terrains (route, gravier, chemin de terre, chemin agricole, sous bois, boue, rocaille..)",
+  "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+  "maintenanceAdv": "Après le lavage, frottez avec un chiffon sec pour éliminer toute trace d'humidité. Lubrifiez la transmission et rangez le vélo dans un endroit frais et sec, à l'abri des produits corrosifs et de l'air salin.",
+  "marketplace": false,
+  "models": [
+    {
+      "availableOnline": true,
+      "modelId": "8766974",
+      "colors": [
+        {
+          "colorId": "296",
+          "colorLabel": "beige crème",
+          "colorHexa": "#DECDBB"
+        }
+      ],
+      "genericColors": [
+        {
+          "colorId": "14",
+          "colorLabel": "beige",
+          "colorHexa": "#C9C0AA"
+        }
+      ],
+      "composition": "Cadre: 100.0% Aluminium",
+      "eligible": true,
+      "marketplace": false,
+      "medias": {
+        "images": {
+          "context": [],
+          "product": [
+            {
+              "url": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833332/k$59cd136a58efffe050be170c2b7f0cf5"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833331/k$f5ef35addde65d7de48ad00880ffde2c/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833331/k$f5ef35addde65d7de48ad00880ffde2c"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2877357/k$67b380a41bedc86ce3468a57332bdad8/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2877357/k$67b380a41bedc86ce3468a57332bdad8"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833329/k$b3389eb6940f293fbe4f558634065153/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833329/k$b3389eb6940f293fbe4f558634065153"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p3128415/k$acad58452ff7993d0b80a89396776f54/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p3128415/k$acad58452ff7993d0b80a89396776f54"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p3128416/k$e3920a65b7a24b971a573a2446cbd9d8/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p3128416/k$e3920a65b7a24b971a573a2446cbd9d8"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833330/k$edae9339552c01de1aa5499a27ce17cf/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833330/k$edae9339552c01de1aa5499a27ce17cf"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833334/k$b7057adfebd5b78e2c8443faee95f97a/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833334/k$b7057adfebd5b78e2c8443faee95f97a"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833333/k$dcd1c5d966b1b8b76c8521eab693c3cf/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833333/k$dcd1c5d966b1b8b76c8521eab693c3cf"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833335/k$9f7d858e9b0e8ad88c788bef3ec54e7e/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833335/k$9f7d858e9b0e8ad88c788bef3ec54e7e"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833336/k$d366d9ef5cd4ee6bb4623aeb8cef94ac/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833336/k$d366d9ef5cd4ee6bb4623aeb8cef94ac"
+              }
+            },
+            {
+              "url": "https://contents.mediadecathlon.com/p2833337/k$5ad1e443f03b3d54033bd40c651a1f0f/picture.jpg",
+              "media": {
+                "extension": "jpg",
+                "name": "picture",
+                "resource": "https://contents.mediadecathlon.com/p2833337/k$5ad1e443f03b3d54033bd40c651a1f0f"
+              }
+            }
+          ]
+        }
+      },
+      "isModelAvailable": true,
+      "sellableOnline": true,
+      "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+      "url": "p/velo-gravel-sram-apex-1x12v-grvl-af-beige/342976/c296m8766974",
+      "sparePartsUrl": "p-a/velo-gravel-sram-apex-1x12v-grvl-af-beige/_/N-0?mc=8766974",
+      "skus": [
+        {
+          "skuId": "7e2a685e-2a6b-4669-a387-6d4efe2663a3",
+          "skuCode": "4661268",
+          "availability": true,
+          "availableInStores": [
+            "00072",
+            "00033"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+            "4b31c5e8-c314-425a-9326-79f7d7001b49",
+            "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+            "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+            "ae13b907-169c-4b3d-af3b-007de3e9107f",
+            "24972f0a-ed13-488f-a2b7-bdec852a660e",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+            "381ca5b0-ba97-4805-af94-c3848f546037",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans homme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos",
+              "Bons plans vélo route"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements",
+              "Vélos & mobilité urbaine"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Bons plans homme",
+            "Vélos Endurance",
+            "Bons plans sports",
+            "Bons plans cycle & mobilité",
+            "Bons plans vélos",
+            "Bons plans vélo route",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Bons plans équipements",
+            "Vélos & mobilité urbaine",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "APP",
+                "WEB_SOLOGNAC",
+                "WEB",
+                "WEB_VAN_RYSEL",
+                "WEB_SIMOND",
+                "ULTIMATE",
+                "WEB_KIPRUN",
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "DAY_TO_DAY_PROMOTION",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14,
+              "informativePrices": [
+                {
+                  "value": 1500,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "Économisez en pack",
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "DAY_TO_DAY_PROMOTION",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "2146612681010",
+            "2146612682017",
+            "2146612684011",
+            "3583787135280"
+          ],
+          "informativePrices": [
+            {
+              "value": 1500,
+              "type": "INITIAL"
+            }
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135280"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {
+            },
+            "J-15": {
+            },
+            "J-30": {
+            }
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XS",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "XS",
+          "sizeValueLabel": "XS",
+          "sizeValueSortOrder": "41",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17397,
+                  "label": "XS",
+                  "order": 2200
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "BUNDLE_AND_SAVE",
+              "display": [
+                {
+                  "text": "Économisez en pack"
+                }
+              ],
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        },
+        {
+          "skuId": "96b1cb5f-71ac-4510-bf59-b64327909ae9",
+          "skuCode": "4661269",
+          "availability": true,
+          "availableInStores": [
+            "00498"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+            "4b31c5e8-c314-425a-9326-79f7d7001b49",
+            "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+            "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+            "ae13b907-169c-4b3d-af3b-007de3e9107f",
+            "24972f0a-ed13-488f-a2b7-bdec852a660e",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+            "381ca5b0-ba97-4805-af94-c3848f546037",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans homme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos",
+              "Bons plans vélo route"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements",
+              "Vélos & mobilité urbaine"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Bons plans homme",
+            "Vélos Endurance",
+            "Bons plans sports",
+            "Bons plans cycle & mobilité",
+            "Bons plans vélos",
+            "Bons plans vélo route",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Bons plans équipements",
+            "Vélos & mobilité urbaine",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "APP",
+                "WEB_SOLOGNAC",
+                "WEB",
+                "WEB_VAN_RYSEL",
+                "WEB_SIMOND",
+                "ULTIMATE",
+                "WEB_KIPRUN",
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "minimumDeliveryCosts": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 15840,
+                  "durationToMinutes": 15840,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "minimumLeadTimes": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 15840,
+                  "durationToMinutes": 15840,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "DAY_TO_DAY_PROMOTION",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14,
+              "informativePrices": [
+                {
+                  "value": 1500,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "Économisez en pack",
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "DAY_TO_DAY_PROMOTION",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "2146612691019",
+            "2146612692016",
+            "2146612694010",
+            "3583787135273"
+          ],
+          "informativePrices": [
+            {
+              "value": 1500,
+              "type": "INITIAL"
+            }
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "minimumDeliveryCosts": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 15840,
+              "durationToMinutes": 15840,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "minimumLeadTimes": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 15840,
+              "durationToMinutes": 15840,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135273"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {
+            },
+            "J-15": {
+            },
+            "J-30": {
+            }
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "S",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "S",
+          "sizeValueLabel": "S",
+          "sizeValueSortOrder": "47",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17398,
+                  "label": "S",
+                  "order": 2300
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "BUNDLE_AND_SAVE",
+              "display": [
+                {
+                  "text": "Économisez en pack"
+                }
+              ],
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        },
+        {
+          "skuId": "92439f53-568a-4d73-882a-01160abf4f0a",
+          "skuCode": "4661270",
+          "availability": true,
+          "availableInStores": [
+            "00081",
+            "00288",
+            "00253",
+            "00067",
+            "01602",
+            "00301"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+            "4b31c5e8-c314-425a-9326-79f7d7001b49",
+            "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+            "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+            "ae13b907-169c-4b3d-af3b-007de3e9107f",
+            "24972f0a-ed13-488f-a2b7-bdec852a660e",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+            "381ca5b0-ba97-4805-af94-c3848f546037",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans homme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos",
+              "Bons plans vélo route"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements",
+              "Vélos & mobilité urbaine"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Bons plans homme",
+            "Vélos Endurance",
+            "Bons plans sports",
+            "Bons plans cycle & mobilité",
+            "Bons plans vélos",
+            "Bons plans vélo route",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Bons plans équipements",
+            "Vélos & mobilité urbaine",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "APP",
+                "WEB_SOLOGNAC",
+                "WEB",
+                "WEB_VAN_RYSEL",
+                "WEB_SIMOND",
+                "ULTIMATE",
+                "WEB_KIPRUN",
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "minimumDeliveryCosts": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 2880,
+                  "durationToMinutes": 2880,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "minimumLeadTimes": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 2880,
+                  "durationToMinutes": 2880,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "DAY_TO_DAY_PROMOTION",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14,
+              "informativePrices": [
+                {
+                  "value": 1500,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "Économisez en pack",
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "DAY_TO_DAY_PROMOTION",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "2146612701015",
+            "2146612702012",
+            "2146612704016",
+            "3583787135266"
+          ],
+          "informativePrices": [
+            {
+              "value": 1500,
+              "type": "INITIAL"
+            }
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "leadTimes": [
+            {
+              "id": "ud-0-48"
+            }
+          ],
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "minimumDeliveryCosts": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 2880,
+              "durationToMinutes": 2880,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "minimumLeadTimes": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 2880,
+              "durationToMinutes": 2880,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135266"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {
+            },
+            "J-15": {
+            },
+            "J-30": {
+            }
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "M",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "M",
+          "sizeValueLabel": "M",
+          "sizeValueSortOrder": "57",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17399,
+                  "label": "M",
+                  "order": 2400
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "BUNDLE_AND_SAVE",
+              "display": [
+                {
+                  "text": "Économisez en pack"
+                }
+              ],
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        },
+        {
+          "skuId": "2c93cce7-8b58-44ac-986b-de65f9549884",
+          "skuCode": "4661271",
+          "availability": true,
+          "availableInStores": [
+            "00129",
+            "00167",
+            "00353",
+            "00011",
+            "00132",
+            "00001",
+            "00116",
+            "00018",
+            "00048",
+            "00027",
+            "00225",
+            "00080",
+            "00191",
+            "00042",
+            "00062",
+            "00030",
+            "00184",
+            "00096"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+            "4b31c5e8-c314-425a-9326-79f7d7001b49",
+            "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+            "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+            "ae13b907-169c-4b3d-af3b-007de3e9107f",
+            "24972f0a-ed13-488f-a2b7-bdec852a660e",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+            "381ca5b0-ba97-4805-af94-c3848f546037",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans homme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos",
+              "Bons plans vélo route"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements",
+              "Vélos & mobilité urbaine"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Bons plans homme",
+            "Vélos Endurance",
+            "Bons plans sports",
+            "Bons plans cycle & mobilité",
+            "Bons plans vélos",
+            "Bons plans vélo route",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Bons plans équipements",
+            "Vélos & mobilité urbaine",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "APP",
+                "WEB_SOLOGNAC",
+                "WEB",
+                "WEB_VAN_RYSEL",
+                "WEB_SIMOND",
+                "ULTIMATE",
+                "WEB_KIPRUN",
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "minimumDeliveryCosts": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 15840,
+                  "durationToMinutes": 15840,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "minimumLeadTimes": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 15840,
+                  "durationToMinutes": 15840,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "DAY_TO_DAY_PROMOTION",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14,
+              "informativePrices": [
+                {
+                  "value": 1500,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "Économisez en pack",
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "DAY_TO_DAY_PROMOTION",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "2146612711014",
+            "2146612712011",
+            "2146612714015",
+            "3583787135259"
+          ],
+          "informativePrices": [
+            {
+              "value": 1500,
+              "type": "INITIAL"
+            }
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "minimumDeliveryCosts": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 15840,
+              "durationToMinutes": 15840,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "minimumLeadTimes": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 15840,
+              "durationToMinutes": 15840,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135259"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {
+            },
+            "J-15": {
+            },
+            "J-30": {
+            }
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "L",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "L",
+          "sizeValueLabel": "L",
+          "sizeValueSortOrder": "64",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17400,
+                  "label": "L",
+                  "order": 2500
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "BUNDLE_AND_SAVE",
+              "display": [
+                {
+                  "text": "Économisez en pack"
+                }
+              ],
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        },
+        {
+          "skuId": "651f5e74-6751-4dce-b9a9-0f07c02ad5be",
+          "skuCode": "4661272",
+          "availability": true,
+          "availableInStores": [
+            "00118",
+            "02485",
+            "00096",
+            "00454",
+            "00067",
+            "01995"
+          ],
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+            "4b31c5e8-c314-425a-9326-79f7d7001b49",
+            "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+            "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+            "ae13b907-169c-4b3d-af3b-007de3e9107f",
+            "24972f0a-ed13-488f-a2b7-bdec852a660e",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+            "381ca5b0-ba97-4805-af94-c3848f546037",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Bons plans & prix justes"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans homme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans sports",
+              "Bons plans cycle & mobilité",
+              "Bons plans vélos",
+              "Bons plans vélo route"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements"
+            ],
+            [
+              "Bons plans & prix justes",
+              "Bons plans",
+              "Bons plans équipements",
+              "Vélos & mobilité urbaine"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Bons plans & prix justes",
+            "Bons plans",
+            "Bons plans homme",
+            "Vélos Endurance",
+            "Bons plans sports",
+            "Bons plans cycle & mobilité",
+            "Bons plans vélos",
+            "Bons plans vélo route",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Bons plans équipements",
+            "Vélos & mobilité urbaine",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "APP",
+                "WEB_SOLOGNAC",
+                "WEB",
+                "WEB_VAN_RYSEL",
+                "WEB_SIMOND",
+                "ULTIMATE",
+                "WEB_KIPRUN",
+                "CUBE_IN_STORE"
+              ],
+              "fulfiller": {
+                "id": "dkt-fulfiller-fr",
+                "name": "Decathlon"
+              },
+              "minimumDeliveryCosts": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 2880,
+                  "durationToMinutes": 2880,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "minimumLeadTimes": [
+                {
+                  "currency": "EUR",
+                  "country": "FR",
+                  "deliveryCost": 19.99,
+                  "durationFromMinutes": 2880,
+                  "durationToMinutes": 2880,
+                  "fulfillmentType": "USER_DELIVERY",
+                  "taxIncluded": true,
+                  "taxRate": 20
+                }
+              ],
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "sameFulfillerSeller": true,
+              "seller": {
+                "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+                "name": "Decathlon",
+                "type": "FIRST_PARTY"
+              },
+              "skuCondition": "NEW",
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "DAY_TO_DAY_PROMOTION",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14,
+              "informativePrices": [
+                {
+                  "value": 1500,
+                  "type": "INITIAL"
+                }
+              ]
+            }
+          ],
+          "commercialMessages": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "Économisez en pack",
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "DAY_TO_DAY_PROMOTION",
+          "eligible": true,
+          "fulfiller": {
+            "id": "dkt-fulfiller-fr",
+            "name": "Decathlon"
+          },
+          "gtins": [
+            "2146612721013",
+            "2146612722010",
+            "2146612724014",
+            "3583787135242"
+          ],
+          "informativePrices": [
+            {
+              "value": 1500,
+              "type": "INITIAL"
+            }
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "leadTimes": [
+            {
+              "id": "ud-0-48"
+            }
+          ],
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "minimumDeliveryCosts": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 2880,
+              "durationToMinutes": 2880,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "minimumLeadTimes": [
+            {
+              "currency": "EUR",
+              "country": "FR",
+              "deliveryCost": 19.99,
+              "durationFromMinutes": 2880,
+              "durationToMinutes": 2880,
+              "fulfillmentType": "USER_DELIVERY",
+              "taxIncluded": true,
+              "taxRate": 20
+            }
+          ],
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135242"
+          ],
+          "provider": "DECATHLON",
+          "sales": {
+            "J-1": {
+            },
+            "J-15": {
+            },
+            "J-30": {
+            }
+          },
+          "sameFulfillerSeller": true,
+          "sellableOnline": true,
+          "seller": {
+            "id": "7c6bd5e2-dce5-4bde-8a08-4a4cab911df6",
+            "name": "Decathlon",
+            "type": "FIRST_PARTY"
+          },
+          "size": "XL",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "XL",
+          "sizeValueLabel": "XL",
+          "sizeValueSortOrder": "70",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17401,
+                  "label": "XL",
+                  "order": 2600
+                }
+              ]
+            }
+          ],
+          "stickers": [
+            {
+              "id": "BUNDLE_AND_SAVE",
+              "name": "BUNDLE_AND_SAVE",
+              "display": [
+                {
+                  "text": "Économisez en pack"
+                }
+              ],
+              "type": "PRICE",
+              "origin": "catcol"
+            }
+          ],
+          "skuCondition": "NEW",
+          "skuOffersConditions": [
+            "NEW"
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        },
+        {
+          "skuId": "f14f518d-fab6-483e-b928-52f0e48f098d",
+          "skuCode": "4661273",
+          "availability": true,
+          "availableOnline": true,
+          "categories": [
+            "116e7832-4d93-451b-a3b4-21f2a83c8594",
+            "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+            "8c465bb8-cff9-4502-9e08-164f112c1be2",
+            "24665f30-91da-41be-9f2c-36c0724be9e9",
+            "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+            "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+            "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+            "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+            "e5c58ee9-cdb8-492a-9e8d-793714146794",
+            "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+            "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+            "718108a4-5782-42fc-b023-4d62a4f30c5d",
+            "a93332d0-9c1d-4521-b841-cceb7632eaee",
+            "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+            "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+            "f063724e-ab88-4b86-a503-08a274221335",
+            "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+            "55f8066b-150f-48b7-9d3d-78c46c69c386",
+            "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+            "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+            "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+            "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+            "810ef315-0499-4061-8dc1-5f9951924b58",
+            "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+            "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+            "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+            "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+            "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+            "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+            "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+            "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+            "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+            "0c5feec0-9359-4526-8fd3-37686a350d29",
+            "6115f2a0-698b-492f-9acb-4c0442822c8e",
+            "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+            "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+            "882ddd60-7c5f-4863-adff-e55198db8c09",
+            "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+            "60d7587c-243e-4c87-8e40-06861fe3234e",
+            "e7462f80-13af-460b-b137-8822dda3b98c",
+            "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+            "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+            "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+            "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+            "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce"
+          ],
+          "categoriesNames": [
+            [
+              "Tous les sports"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Mobilité",
+              "Vélo route"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Endurance"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur"
+            ],
+            [
+              "Boutiques",
+              "Opérations du moment",
+              "C'est le printemps",
+              "Balade en extérieur",
+              "VTT"
+            ],
+            [
+              "Equipements & loisirs"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte"
+            ],
+            [
+              "Equipements & loisirs",
+              "Cyclisme",
+              "Vélos adulte",
+              "Gravel"
+            ],
+            [
+              "Boutiques",
+              "App"
+            ],
+            [
+              "Boutiques",
+              "App",
+              "Meilleures ventes"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Vélos de Route & Gravel",
+              "Vélos Gravel",
+              "Vélos Gravel Homme"
+            ],
+            [
+              "Marques"
+            ],
+            [
+              "Marques",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Terrains de jeu",
+              "Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Boutique vélo",
+              "Bikepacking",
+              "Vélos Bikepacking"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos Gravel"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques vélo",
+              "Offre accessoires",
+              "OP -15%: Vélos"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services"
+            ],
+            [
+              "Boutiques",
+              "Boutiques sport",
+              "Boutiques services",
+              "Produits financement"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel"
+            ],
+            [
+              "Tous les sports",
+              "Vélo route",
+              "Route et Gravel",
+              "Gravel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Lignes produits",
+              "EDR"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Marques Vélo",
+              "Van Rysel"
+            ],
+            [
+              "Marques",
+              "Van Rysel",
+              "Vélos Van Rysel",
+              "Vélos Gravel Van Rysel",
+              "Van Rysel GRVL"
+            ],
+            [
+              "Tous les sports",
+              "Vélo Cyclisme",
+              "Vélos",
+              "Vélos homme"
+            ]
+          ],
+          "categoryLocationTriggers": [
+            "Tous les sports",
+            "Vélo route",
+            "Vélos de Route & Gravel",
+            "Vélos Gravel",
+            "Boutiques",
+            "Boutiques sport",
+            "Boutiques vélo",
+            "Mobilité",
+            "Vélos Endurance",
+            "Opérations du moment",
+            "C'est le printemps",
+            "Balade en extérieur",
+            "VTT",
+            "Equipements & loisirs",
+            "Cyclisme",
+            "Vélos adulte",
+            "Gravel",
+            "App",
+            "Meilleures ventes",
+            "Vélos Gravel Homme",
+            "Marques",
+            "Van Rysel",
+            "Vélos Van Rysel",
+            "Vélos Gravel Van Rysel",
+            "Terrains de jeu",
+            "Vélo Cyclisme",
+            "Vélos",
+            "Marques Vélo",
+            "Boutique vélo",
+            "Bikepacking",
+            "Vélos Bikepacking",
+            "Offre accessoires",
+            "OP -15%: Vélos",
+            "Boutiques services",
+            "Produits financement",
+            "Route et Gravel",
+            "Lignes produits",
+            "EDR",
+            "Van Rysel GRVL",
+            "Vélos homme"
+          ],
+          "channels": [
+            "CUBE_IN_STORE"
+          ],
+          "channelOffers": [
+            {
+              "channels": [
+                "CUBE_IN_STORE"
+              ],
+              "partner": {
+                "id": "DecathlonPartner"
+              },
+              "partnerIds": [
+                "DecathlonPartner"
+              ],
+              "price": 1149.99,
+              "priceWithoutTaxes": 958.325,
+              "previousPrice": 1349.99,
+              "previousPriceWithoutTaxes": 1124.992,
+              "priceStart": "2026-10-30T23:00:00.000Z",
+              "priceEnd": "2026-12-05T23:00:00.000Z",
+              "vat": 0.2,
+              "discountType": "END_OF_LINE",
+              "currency": "EUR",
+              "discountStartDate": "2026-10-30T23:00:00.000Z",
+              "discountEndDate": "2026-12-05T23:00:00.000Z",
+              "discountRate": 14
+            }
+          ],
+          "currency": "EUR",
+          "discountEndDate": "2026-12-05T23:00:00.000Z",
+          "discountRate": 14,
+          "discountStartDate": "2026-10-30T23:00:00.000Z",
+          "discountType": "END_OF_LINE",
+          "eligible": true,
+          "gtins": [
+            "2146612731012",
+            "2146612732019",
+            "2146612734013",
+            "3583787135235"
+          ],
+          "isOfferPriceUniform": true,
+          "isSkuAvailable": true,
+          "marketplace": false,
+          "mainParentCategory": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "onlineAvailability": true,
+          "partner": {
+            "id": "DecathlonPartner"
+          },
+          "partnerIds": [
+            "DecathlonPartner"
+          ],
+          "previousPrice": 1349.99,
+          "previousPriceWithoutTaxes": 1124.992,
+          "price": 1149.99,
+          "priceEnd": "2026-12-05T23:00:00.000Z",
+          "priceStart": "2026-10-30T23:00:00.000Z",
+          "priceWithoutTaxes": 958.325,
+          "primaryGtins": [
+            "3583787135235"
+          ],
+          "provider": "DECATHLON",
+          "sellableOnline": true,
+          "size": "XXL",
+          "sizeGridId": "Z200",
+          "sizeGridValue": "2XL",
+          "sizeValueLabel": "XXL",
+          "sizeValueSortOrder": "72",
+          "sizeGroups": [
+            {
+              "id": 37,
+              "label": "taille",
+              "sizeGroupItems": [
+                {
+                  "id": 17402,
+                  "label": "2XL",
+                  "order": 2700
+                }
+              ]
+            }
+          ],
+          "state": "ACTIVE",
+          "vat": 0.2,
+          "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige",
+          "weight": {
+            "unitText": "kg",
+            "value": 11.3
+          }
+        }
+      ],
+      "rankings": [
+        {
+          "rankingName": "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999844,
+          "computed": false
+        },
+        {
+          "rankingName": "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999966,
+          "computed": false
+        },
+        {
+          "rankingName": "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999966,
+          "computed": false
+        },
+        {
+          "rankingName": "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999982,
+          "computed": false
+        },
+        {
+          "rankingName": "60d7587c-243e-4c87-8e40-06861fe3234e",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999996,
+          "computed": false
+        },
+        {
+          "rankingName": "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999998,
+          "computed": false
+        },
+        {
+          "rankingName": "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999966,
+          "computed": false
+        },
+        {
+          "rankingName": "0c5feec0-9359-4526-8fd3-37686a350d29",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999998,
+          "computed": false
+        },
+        {
+          "rankingName": "24665f30-91da-41be-9f2c-36c0724be9e9",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "a93332d0-9c1d-4521-b841-cceb7632eaee",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999986,
+          "computed": false
+        },
+        {
+          "rankingName": "e7462f80-13af-460b-b137-8822dda3b98c",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999997,
+          "computed": false
+        },
+        {
+          "rankingName": "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999996,
+          "computed": false
+        },
+        {
+          "rankingName": "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "381ca5b0-ba97-4805-af94-c3848f546037",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999988,
+          "computed": false
+        },
+        {
+          "rankingName": "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999968,
+          "computed": false
+        },
+        {
+          "rankingName": "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999916,
+          "computed": false
+        },
+        {
+          "rankingName": "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999996,
+          "computed": false
+        },
+        {
+          "rankingName": "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999882,
+          "computed": false
+        },
+        {
+          "rankingName": "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999998,
+          "computed": false
+        },
+        {
+          "rankingName": "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999976,
+          "computed": false
+        },
+        {
+          "rankingName": "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999998,
+          "computed": false
+        },
+        {
+          "rankingName": "8c465bb8-cff9-4502-9e08-164f112c1be2",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999990,
+          "computed": false
+        },
+        {
+          "rankingName": "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999992,
+          "computed": false
+        },
+        {
+          "rankingName": "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999958,
+          "computed": false
+        },
+        {
+          "rankingName": "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999944,
+          "computed": false
+        },
+        {
+          "rankingName": "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999998,
+          "computed": false
+        },
+        {
+          "rankingName": "e5c58ee9-cdb8-492a-9e8d-793714146794",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "6115f2a0-698b-492f-9acb-4c0442822c8e",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999936,
+          "computed": false
+        },
+        {
+          "rankingName": "882ddd60-7c5f-4863-adff-e55198db8c09",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999992,
+          "computed": false
+        },
+        {
+          "rankingName": "24972f0a-ed13-488f-a2b7-bdec852a660e",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999990,
+          "computed": false
+        },
+        {
+          "rankingName": "116e7832-4d93-451b-a3b4-21f2a83c8594",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999822,
+          "computed": false
+        },
+        {
+          "rankingName": "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "718108a4-5782-42fc-b023-4d62a4f30c5d",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999952,
+          "computed": false
+        },
+        {
+          "rankingName": "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999996,
+          "computed": false
+        },
+        {
+          "rankingName": "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999986,
+          "computed": false
+        },
+        {
+          "rankingName": "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999924,
+          "computed": false
+        },
+        {
+          "rankingName": "55f8066b-150f-48b7-9d3d-78c46c69c386",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999999,
+          "computed": false
+        },
+        {
+          "rankingName": "f063724e-ab88-4b86-a503-08a274221335",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999974,
+          "computed": false
+        },
+        {
+          "rankingName": "ae13b907-169c-4b3d-af3b-007de3e9107f",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999984,
+          "computed": false
+        },
+        {
+          "rankingName": "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999994,
+          "computed": false
+        },
+        {
+          "rankingName": "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999976,
+          "computed": false
+        },
+        {
+          "rankingName": "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999972,
+          "computed": false
+        },
+        {
+          "rankingName": "810ef315-0499-4061-8dc1-5f9951924b58",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999994,
+          "computed": false
+        },
+        {
+          "rankingName": "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999986,
+          "computed": false
+        },
+        {
+          "rankingName": "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999992,
+          "computed": false
+        },
+        {
+          "rankingName": "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999970,
+          "computed": false
+        },
+        {
+          "rankingName": "4b31c5e8-c314-425a-9326-79f7d7001b49",
+          "rankingOrigin": "easyence",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999910,
+          "computed": false
+        },
+        {
+          "rankingName": "*",
+          "rankingOrigin": "united",
+          "rankingType": "rankingScore",
+          "rankingValue": 9999897,
+          "computed": false
+        }
+      ],
+      "leadTimes": [
+        {
+          "channels": [
+            "APP",
+            "WEB",
+            "WEB_VAN_RYSEL",
+            "ULTIMATE",
+            "CUBE_IN_STORE"
+          ],
+          "values": [
+            {
+              "id": "ud-0-48"
+            }
+          ]
+        }
+      ],
+      "varianceCode": "c296m8766974"
+    }
+  ],
+  "natureLabel": "vélo gravel",
+  "notice": "https://cdn.decathlon-share.com/product-user-guide/620278fb514df/world-usg-multilingual-bike-manual.pdf",
+  "productBenefits": [
+    {
+      "productBenefitId": "246",
+      "productBenefitLabel": "nombre de vitesses",
+      "productBenefitValue": "Transmission SRAM APEX 12 vitesses - Mono plateau 40T - Cassette 11/44",
+      "productBenefitPicto": "82693"
+    },
+    {
+      "productBenefitId": "384",
+      "productBenefitLabel": "puissance de freinage",
+      "productBenefitValue": "Freins à disque hydrauliques SRAM APEX D1 - 160mm à l'avant et à l'arrière",
+      "productBenefitPicto": "72607"
+    },
+    {
+      "productBenefitId": "325",
+      "productBenefitLabel": "rendement",
+      "productBenefitValue": "Roues aluminium - Pneus Hutchinson Touareg 700x45C - tubeless ready",
+      "productBenefitPicto": "82687"
+    },
+    {
+      "productBenefitId": "64",
+      "productBenefitLabel": "légèreté",
+      "productBenefitValue": "Cadre aluminium - Fourche carbone - Poids du vélo complet à 10,88 kg en taille M",
+      "productBenefitPicto": "108694"
+    },
+    {
+      "productBenefitId": "503",
+      "productBenefitLabel": "capacité de chargement",
+      "productBenefitValue": "Poids maximum utilisateur + chargement 110kg",
+      "productBenefitPicto": "82694"
+    }
+  ],
+  "parentProductNatureLabel": "MATERIEL",
+  "productNatureId": "11706",
+  "productNatureGroupLevel1": {
+    "id": "129",
+    "label": "mobilité"
+  },
+  "productNatureGroupLevel2": {
+    "id": "168",
+    "label": "Vélo"
+  },
+  "productNatureType": {
+    "id": "1",
+    "label": "produit"
+  },
+  "productOrigin": [
+    "1P",
+    "PASSION"
+  ],
+  "rankings": [
+    {
+      "rankingName": "39e079dc-c848-4e1b-899e-d9adf7d0baf8",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999936,
+      "computed": false
+    },
+    {
+      "rankingName": "f408c8ce-849b-4695-a3aa-6e13b3f53718",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999996,
+      "computed": false
+    },
+    {
+      "rankingName": "68ee3d89-d6d1-4d9d-a652-24bb8a760b22",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999998,
+      "computed": false
+    },
+    {
+      "rankingName": "*",
+      "rankingOrigin": "united",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999897,
+      "computed": true
+    },
+    {
+      "rankingName": "961abf84-9f39-4b50-9d31-16b6d1d6f04e",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999992,
+      "computed": false
+    },
+    {
+      "rankingName": "ff6a43ee-56d4-467f-ac84-f1fede3623f0",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999986,
+      "computed": false
+    },
+    {
+      "rankingName": "55349910-34ef-4d9d-b8b8-9372949d4f1b",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999924,
+      "computed": false
+    },
+    {
+      "rankingName": "9bef58cd-edbf-4859-9c5b-c16fb6a0f6b9",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999996,
+      "computed": false
+    },
+    {
+      "rankingName": "718108a4-5782-42fc-b023-4d62a4f30c5d",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999952,
+      "computed": false
+    },
+    {
+      "rankingName": "e08fb126-5b2b-43d5-8589-87041b4c6e1f",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "3eabe0c5-cfa1-4439-a58b-939bdac3508a",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999998,
+      "computed": false
+    },
+    {
+      "rankingName": "882ddd60-7c5f-4863-adff-e55198db8c09",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999992,
+      "computed": false
+    },
+    {
+      "rankingName": "381ca5b0-ba97-4805-af94-c3848f546037",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999988,
+      "computed": false
+    },
+    {
+      "rankingName": "0df64c4b-2d28-4e97-a621-d8d4c2877974",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999916,
+      "computed": false
+    },
+    {
+      "rankingName": "6115f2a0-698b-492f-9acb-4c0442822c8e",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "7e6063e0-61a2-4fad-aac7-cea07b38c6d1",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "daf6a52b-3efa-4d8f-9168-65c4b06019fe",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999998,
+      "computed": false
+    },
+    {
+      "rankingName": "db1f5fad-6e2f-45a0-85be-c2f46ed3d042",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999996,
+      "computed": false
+    },
+    {
+      "rankingName": "4bd79ac7-0548-4dad-83c5-6ff11ad5e500",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999986,
+      "computed": false
+    },
+    {
+      "rankingName": "4d04ebc9-555e-4cb5-9840-57a54b39ef14",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "8e1d6055-37c4-40e9-9fb8-748d6a486a34",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "0c5feec0-9359-4526-8fd3-37686a350d29",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "24972f0a-ed13-488f-a2b7-bdec852a660e",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999990,
+      "computed": false
+    },
+    {
+      "rankingName": "e5c58ee9-cdb8-492a-9e8d-793714146794",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "38b18ab2-30b2-4153-a8ad-da2dc9372791",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999990,
+      "computed": false
+    },
+    {
+      "rankingName": "d3d10836-e8bf-4c6d-9a19-138d345c20e8",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999958,
+      "computed": false
+    },
+    {
+      "rankingName": "a6c5d1a5-f59e-43df-a103-e4403e59d5cd",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999966,
+      "computed": false
+    },
+    {
+      "rankingName": "0e047e5a-5be4-4643-a09a-7abfba19a9cb",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999992,
+      "computed": false
+    },
+    {
+      "rankingName": "cb9c831f-6e62-49fd-911d-0a43f75008b6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "a53d6d48-a309-4868-bbc7-ddb541f4fb24",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999970,
+      "computed": false
+    },
+    {
+      "rankingName": "f063724e-ab88-4b86-a503-08a274221335",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999974,
+      "computed": false
+    },
+    {
+      "rankingName": "f3cffaaf-5313-415d-a59f-f5bf5f01cb7d",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999998,
+      "computed": false
+    },
+    {
+      "rankingName": "810ef315-0499-4061-8dc1-5f9951924b58",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999994,
+      "computed": false
+    },
+    {
+      "rankingName": "24665f30-91da-41be-9f2c-36c0724be9e9",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "4b31c5e8-c314-425a-9326-79f7d7001b49",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999910,
+      "computed": false
+    },
+    {
+      "rankingName": "4c4e3fa0-09f2-4b97-91a9-7ecd3631db6a",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999844,
+      "computed": false
+    },
+    {
+      "rankingName": "a2c28e6c-819c-4e11-ae9b-88b7d38ad8ce",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999998,
+      "computed": false
+    },
+    {
+      "rankingName": "7225af59-83a7-4d88-8ee2-2f73c23901b1",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999882,
+      "computed": false
+    },
+    {
+      "rankingName": "b9c3dee6-1db2-41f2-8ab8-7981992298ff",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999982,
+      "computed": false
+    },
+    {
+      "rankingName": "0a2e9c9c-296e-4d19-bd26-16c6c1d65dbf",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999966,
+      "computed": false
+    },
+    {
+      "rankingName": "6015bf26-8b9e-47c3-ab74-e27081b550f6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999968,
+      "computed": false
+    },
+    {
+      "rankingName": "58025c0c-f01a-4aa2-8fb3-e5f86ec3674b",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999972,
+      "computed": false
+    },
+    {
+      "rankingName": "4c3fd9ca-0140-4f9a-9066-9c984202e028",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999976,
+      "computed": false
+    },
+    {
+      "rankingName": "a93332d0-9c1d-4521-b841-cceb7632eaee",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999986,
+      "computed": false
+    },
+    {
+      "rankingName": "a67ff7e7-fa0f-48ee-b0d0-4a337930fb82",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "ae13b907-169c-4b3d-af3b-007de3e9107f",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999984,
+      "computed": false
+    },
+    {
+      "rankingName": "e7462f80-13af-460b-b137-8822dda3b98c",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999997,
+      "computed": false
+    },
+    {
+      "rankingName": "08f64ee8-833e-4b68-8aa6-6d3c6a1f6ec6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999966,
+      "computed": false
+    },
+    {
+      "rankingName": "202bb2b7-fa33-46ac-8eda-3a197f97c6e7",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999994,
+      "computed": false
+    },
+    {
+      "rankingName": "116e7832-4d93-451b-a3b4-21f2a83c8594",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999822,
+      "computed": false
+    },
+    {
+      "rankingName": "84ed8886-2d12-4e51-a7e8-ead0a5ac4222",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999976,
+      "computed": false
+    },
+    {
+      "rankingName": "55f8066b-150f-48b7-9d3d-78c46c69c386",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "8c465bb8-cff9-4502-9e08-164f112c1be2",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999999,
+      "computed": false
+    },
+    {
+      "rankingName": "e1b2b247-944c-4c71-8fc9-4de049ad59f6",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999944,
+      "computed": false
+    },
+    {
+      "rankingName": "60d7587c-243e-4c87-8e40-06861fe3234e",
+      "rankingOrigin": "easyence",
+      "rankingType": "rankingScore",
+      "rankingValue": 9999996,
+      "computed": false
+    }
+  ],
+  "reviews": {
+    "notation": 4.46,
+    "count": 137
+  },
+  "sellableOnline": true,
+  "sportGroups": [
+    {
+      "sportGroupId": "191",
+      "sportGroupLabel": "vélo route"
+    }
+  ],
+  "sports": [
+    {
+      "sportId": 195,
+      "sportLabel": "cyclotourisme"
+    },
+    {
+      "sportId": 196,
+      "sportLabel": "gravel"
+    }
+  ],
+  "sportDisciplines": [
+    {
+      "id": "f6100582-8f31-475c-a97e-c4d3c9eb25a0",
+      "name": "Cyclotourisme"
+    },
+    {
+      "id": "17d626e3-7f1f-4da7-b5e9-6ca275d25944",
+      "name": "Gravel"
+    }
+  ],
+  "storageAdv": "Stocker le vélo dans un endroit sec et tempéré.\nPour une utilisation ou un stockage en milieu salin, prévoir un lavage systématique après chaque utilisation.",
+  "structurationValues": [
+    {
+      "structurationValueStructurationTypeId": "6",
+      "structurationTypeLabel": "niveau de pratique",
+      "structurationValueId": "3",
+      "structurationValueLabel": "confirmé"
+    },
+    {
+      "structurationValueStructurationTypeId": "18",
+      "structurationTypeLabel": "suspension",
+      "structurationValueId": "78",
+      "structurationValueLabel": "rigide"
+    },
+    {
+      "structurationValueStructurationTypeId": "19",
+      "structurationTypeLabel": "assistance électrique",
+      "structurationValueId": "178",
+      "structurationValueLabel": "sans assistance électrique"
+    },
+    {
+      "structurationValueStructurationTypeId": "56",
+      "structurationTypeLabel": "charge maximale",
+      "structurationValueId": "286",
+      "structurationValueLabel": "110 kg"
+    },
+    {
+      "structurationValueStructurationTypeId": "109",
+      "structurationTypeLabel": "matière du cadre de vélo",
+      "structurationValueId": "428",
+      "structurationValueLabel": "cadre aluminium"
+    },
+    {
+      "structurationValueStructurationTypeId": "216",
+      "structurationTypeLabel": "taille de roue",
+      "structurationValueId": "982",
+      "structurationValueLabel": "700 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "85",
+      "structurationTypeLabel": "nombre de vitesse",
+      "structurationValueId": "3109",
+      "structurationValueLabel": "12 vitesses"
+    },
+    {
+      "structurationValueStructurationTypeId": "255",
+      "structurationTypeLabel": "connecté",
+      "structurationValueId": "3334",
+      "structurationValueLabel": "non connecté"
+    },
+    {
+      "structurationValueStructurationTypeId": "192",
+      "structurationTypeLabel": "type de freins",
+      "structurationValueId": "6352",
+      "structurationValueLabel": "freins à disque hydrauliques"
+    },
+    {
+      "structurationValueStructurationTypeId": "590",
+      "structurationTypeLabel": "poids (en kg)",
+      "structurationValueId": "13855",
+      "structurationValueLabel": "10,5 kg"
+    },
+    {
+      "structurationValueStructurationTypeId": "1325",
+      "structurationTypeLabel": "taille des disques avants (en mm)",
+      "structurationValueId": "17420",
+      "structurationValueLabel": "160 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "1326",
+      "structurationTypeLabel": "taille des disques arrières (en mm)",
+      "structurationValueId": "17422",
+      "structurationValueLabel": "160 mm"
+    },
+    {
+      "structurationValueStructurationTypeId": "937",
+      "structurationTypeLabel": "type de chargeur",
+      "structurationValueId": "17693",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "554",
+      "structurationTypeLabel": "capacité de la batterie (en Wh)",
+      "structurationValueId": "17694",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "94",
+      "structurationTypeLabel": "position moteur",
+      "structurationValueId": "17695",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "1337",
+      "structurationTypeLabel": "couple moteur maximum",
+      "structurationValueId": "17702",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "875",
+      "structurationTypeLabel": "batterie amovible",
+      "structurationValueId": "17703",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "647",
+      "structurationTypeLabel": "batterie intégrée",
+      "structurationValueId": "19530",
+      "structurationValueLabel": "non concerné"
+    },
+    {
+      "structurationValueStructurationTypeId": "552",
+      "structurationTypeLabel": "autonomie (en km)",
+      "structurationValueId": "29482",
+      "structurationValueLabel": "Non concerné"
+    }
+  ],
+  "supermodelPath": "velo-gravel-sram-apex-1x12v-grvl-af-beige/_/R-p-342976",
+  "types": [
+    "product_by_decathlon",
+    "PRODUCT_BY_DECATHLON"
+  ],
+  "url": "p/velo-gravel-sram-apex-1x12v-grvl-af-beige/342976/c296m8766974",
+  "usageRestriction": "Ne pas dépasser le poids maximal cycliste + équipement de 110 Kg",
+  "varianceCodes": [
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ALL"
+    },
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "APP"
+    },
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "WEB"
+    },
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "WEB_VAN_RYSEL"
+    },
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "ULTIMATE"
+    },
+    {
+      "type": "colors",
+      "count": 1,
+      "channel": "CUBE_IN_STORE"
+    }
+  ],
+  "variantType": "color",
+  "webLabel": "Vélo gravel SRAM Apex 1x12v, GRVL AF Beige"
+}

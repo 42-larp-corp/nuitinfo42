@@ -1,0 +1,53 @@
+[
+  {
+    "n": 1,
+    "debut": 2006,
+    "fin": 2015,
+    "titre": "Avant l’IA",
+    "accroche": "Le monde se connecte, les machines obéissent encore à la règle.",
+    "texte": "Les ordinateurs exécutent des consignes écrites une à une par des humains. Le smartphone met Internet dans toutes les poches, la génétique et la physique repoussent leurs limites, et la donnée devient abondante : c’est le terreau de ce qui va suivre.",
+    "objet": {
+      "titre": "Le smartphone tactile",
+      "texte": "Une interface que tout le monde sait utiliser sans mode d’emploi."
+    },
+    "points": [
+      "Logiciels à règles explicites",
+      "Données massives, encore peu exploitées",
+      "Science de grands instruments"
+    ]
+  },
+  {
+    "n": 2,
+    "debut": 2016,
+    "fin": 2025,
+    "titre": "Début de l’IA",
+    "accroche": "Les machines apprennent, puis se mettent à converser.",
+    "texte": "Les réseaux de neurones battent les champions, lisent des textes, prédisent la forme des protéines. En 2022, un assistant conversationnel rend l’IA accessible à des centaines de millions de personnes. L’enthousiasme grandit, les questions d’éthique aussi.",
+    "objet": {
+      "titre": "L’assistant conversationnel",
+      "texte": "Pour la première fois, on parle à une machine avec ses propres mots."
+    },
+    "points": [
+      "Apprentissage profond",
+      "Modèles de langage",
+      "IA au service de la science"
+    ]
+  },
+  {
+    "n": 3,
+    "debut": 2026,
+    "fin": 2046,
+    "titre": "Grand avancée",
+    "accroche": "Scénarios fictifs : et si l’IA servait le bien commun ?",
+    "texte": "Cet âge est imaginé, pas prédit. Nous y projetons des usages où l’IA est vérifiable, sobre et partagée : soins de proximité, énergie pilotée finement, savoirs ouverts à tous. Chaque notice fictive est signalée comme telle ; les produits Decathlon de 2026, eux, sont bien réels.",
+    "objet": {
+      "titre": "Le carnet de savoirs commun",
+      "texte": "Une mémoire ouverte où chacun dépose et retrouve ce qu’il a appris."
+    },
+    "points": [
+      "IA vérifiable et sobre",
+      "Santé et éducation de proximité",
+      "Transmission entre générations"
+    ]
+  }
+]
