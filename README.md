@@ -109,3 +109,13 @@ docker run --rm -p 3000:3000 equipe-42
 
 - Ne jamais commiter `.env` (voir `.env.example`).
 - Commits fréquents recommandés (défi TPS / qualité).
+- 42 
+
+## Usage de l'IA
+
+- Claude pour le TypeScript et l'html/css
+- Image
+
+## Difficulté rencontré
+- Setup bun pour et l'hebergement
+- DOCKER
