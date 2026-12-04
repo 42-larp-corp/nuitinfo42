@@ -119,3 +119,13 @@ docker run --rm -p 3000:3000 equipe-42
 ## Difficulté rencontré
 - Setup bun pour et l'hebergement
 - DOCKER
+
+## Choix Artistique
+
+Nous avons décidé de fusionner le challenge Curl et le challenge Décathlon afin d’innover et de proposer une expérience unique permettant 
+de découvrir vos produits grâce à des terminaux interactifs.
+
+De plus, nous avons veillé à ce que les descriptions des produits directement sur le site soient les plus détaillées possible. C’est pourquoi 
+nous avons choisi de créer des sous-catégories en fonction du niveau de pratique : Débutant, Régulier et Expert.
+
+Enfin, les autres boutons ont été conçus pour favoriser l’accessibilité et permettre à tous les utilisateurs de profiter pleinement de l’expérience.
