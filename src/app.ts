@@ -8,6 +8,7 @@ import { chargerContenu, trouverNotice } from './donnees'
 import type { Contenu } from './donnees'
 import { basculer, empreinte, lireVotes, mesEpingles } from './etat'
 import * as html from './html'
+import { chargerImages, DOSSIER_IMAGES, lireCredits } from './images'
 import * as texte from './texte'
 
 const SITE = fileURLToPath(new URL('../site/', import.meta.url))
@@ -58,20 +59,45 @@ const avecCouleur = (req: Request) => {
 
 // Réponse texte. Avec ?anim, l'écran s'affiche ligne par ligne (6 s maximum) :
 // le résultat final est identique à l'écran fixe, seule l'arrivée est animée.
-function reponseTexte(req: Request, corps: string, status = 200): Response {
+// `images` : versions successives d'un dessin présent dans le corps, rejouées sur place.
+const PAUSE_IMAGE = 90
+
+function reponseTexte(req: Request, corps: string, status = 200, images: string[][] = []): Response {
   if (!new URL(req.url).searchParams.has('anim') || req.method === 'HEAD') {
     return new Response(corps, { status, headers: ENTETES_TEXTE })
   }
   const lignes = corps.replace(/\n$/, '').split('\n')
-  const pause = Math.min(60, ANIM_MAX_MS / Math.max(1, lignes.length))
+  const fixe = images.at(-1)
+  const debut = fixe ? lignes.indexOf(fixe[0]!) : -1
+  const budget = ANIM_MAX_MS - (debut >= 0 ? images.length * PAUSE_IMAGE : 0)
+  const pause = Math.min(60, budget / Math.max(1, lignes.length))
   const encodeur = new TextEncoder()
+  const attendre = (ms: number) => new Promise((r) => setTimeout(r, ms))
+  let coupe = false // le visiteur a interrompu curl
   const flux = new ReadableStream<Uint8Array>({
     async start(controleur) {
-      for (const ligne of lignes) {
-        controleur.enqueue(encodeur.encode(ligne + '\n'))
-        await new Promise((r) => setTimeout(r, pause))
+      const envoyer = async (texte: string, ms: number) => {
+        if (coupe) return
+        controleur.enqueue(encodeur.encode(texte))
+        await attendre(ms)
       }
-      controleur.close()
+      for (let i = 0; i < lignes.length; i++) {
+        if (i === debut) {
+          const hauteur = fixe!.length
+          for (const [k, image] of images.entries()) {
+            // ESC[nA remonte le curseur, ESC[2K efface la ligne avant de la redessiner
+            const retour = k > 0 ? `\x1b[${hauteur}A` : ''
+            await envoyer(retour + image.map((l) => `\x1b[2K${l}\n`).join(''), PAUSE_IMAGE)
+          }
+          i += hauteur - 1
+          continue
+        }
+        await envoyer(lignes[i] + '\n', pause)
+      }
+      if (!coupe) controleur.close()
+    },
+    cancel() {
+      coupe = true
     },
   })
   return new Response(flux, { status, headers: ENTETES_TEXTE })
@@ -100,6 +126,14 @@ async function route(req: Request, adresse: string): Promise<Response> {
   if (chemin === '/style.css') {
     const css = await readFile(`${SITE}style.css`)
     return new Response(css, { headers: { 'Content-Type': 'text/css; charset=utf-8' } })
+  }
+  const image = /^\/images\/timeline\/([\w-]+\.webp)$/.exec(chemin)
+  if (image) {
+    const octets = await readFile(`${DOSSIER_IMAGES}${image[1]}`).catch(() => null)
+    if (!octets) return new Response('Image introuvable\n', { status: 404, headers: ENTETES_TEXTE })
+    return new Response(octets, {
+      headers: { 'Content-Type': 'image/webp', 'Cache-Control': 'public, max-age=86400' },
+    })
   }
   if (chemin === '/api/status') return json({ status: 'ok' })
   const client = empreinte(adresse)
@@ -163,15 +197,22 @@ async function route(req: Request, adresse: string): Promise<Response> {
   if (page === 'frise' && segments.length === 1) {
     return format === 'texte'
       ? reponseTexte(req, texte.frise(c, ctx()))
-      : reponseHtml(html.frise(c, base, lireVotes(), mes))
+      : reponseHtml(html.frise(c, base, lireVotes(), mes, await chargerImages()))
   }
 
   if (page === 'frise' && segments.length === 2 && cible) {
     const n = trouverNotice(c, cible)
     if (!n) return absent(cible)
     return format === 'texte'
-      ? reponseTexte(req, texte.notice(c, ctx(), n))
-      : reponseHtml(html.notice(c, base, lireVotes(), mes, n))
+      ? reponseTexte(req, texte.notice(c, ctx(), n), 200, texte.animationDessin(n, ctx()))
+      : reponseHtml(html.notice(c, base, lireVotes(), mes, n, await chargerImages()))
+  }
+
+  if (page === 'credits' && segments.length === 1) {
+    const liste = await lireCredits()
+    return format === 'texte'
+      ? reponseTexte(req, texte.credits(liste, ctx()))
+      : reponseHtml(html.credits(c, base, liste))
   }
 
   if (page === 'ages' && segments.length === 1) {

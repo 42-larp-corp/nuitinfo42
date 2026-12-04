@@ -19,5 +19,7 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"]
+  "include": ["src"],
+  // cli.ts : ancien écran terminal, plus importé nulle part
+  "exclude": ["src/cli.ts"]
 }

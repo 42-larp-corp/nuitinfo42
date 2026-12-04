@@ -2,6 +2,8 @@
 // 80 colonnes maximum, UTF-8, couleurs ANSI désactivables. Aucune balise HTML.
 import { commandes, noticesDeLAge } from './donnees'
 import type { Age, Contenu, Notice, Produit } from './donnees'
+import { dessin, genreDe } from './dessins'
+import type { Credit } from './images'
 
 export type Ctx = { base: string; couleur: boolean; votes: Record<string, number> }
 
@@ -187,6 +189,41 @@ const legende = (st: Style) =>
   '  ' + st.pale(`${MARQUEUR.reel} repère réel   ${MARQUEUR.fiction} fiction   `) + st.deca(MARQUEUR.produit) + st.pale(' produit Decathlon')
 
 // ---------------------------------------------------------------
+// Dessin des produits : dégradé bleu → violet → vert
+// ---------------------------------------------------------------
+const DEGRADE = [[0, 110, 255], [160, 80, 255], [0, 210, 130]] as const
+
+function degrade(lignes: string[], st: Style, phase: number): string[] {
+  const teinte = (x: number) => {
+    // aller-retour dans la palette, pour que le décalage reste continu
+    const u = (x / 63 + phase) % 2
+    const p = (u > 1 ? 2 - u : u) * (DEGRADE.length - 1)
+    const i = Math.min(Math.floor(p), DEGRADE.length - 2)
+    const [r, g, b] = DEGRADE[i]!.map((v, k) => Math.round(v + (DEGRADE[i + 1]![k]! - v) * (p - i)))
+    return st.rgb(r!, g!, b!)
+  }
+  return lignes.map((l) => {
+    // un seul code couleur par tranche de 4 colonnes
+    const car = [...l]
+    let out = '       '
+    for (let x = 0; x < car.length; x += 4) out += teinte(x)(car.slice(x, x + 4).join(''))
+    return out
+  })
+}
+
+// Images successives pour ?anim : les couleurs glissent et les roues tournent.
+// La dernière est identique au dessin fixe.
+export function animationDessin(n: Notice, ctx: Ctx): string[][] {
+  const genre = n.produit ? genreDe(n.titre) : null
+  if (!genre || !ctx.couleur) return []
+  const st = style(true)
+  const total = 20
+  return Array.from({ length: total + 1 }, (_, i) =>
+    degrade(dessin(genre, ((i % total) / total) * Math.PI * 4), st, ((i % total) / total) * 2),
+  )
+}
+
+// ---------------------------------------------------------------
 // Écrans
 // ---------------------------------------------------------------
 export function accueil(c: Contenu, ctx: Ctx): string {
@@ -319,6 +356,8 @@ export function notice(c: Contenu, ctx: Ctx, n: Notice): string {
   const titreBarre = `${n.annee} · ${LIBELLE[n.type].toUpperCase()}`
   const L: string[] = [n.type === 'produit' ? st.barreDeca(padFin(' ' + titreBarre, LARGEUR)) : barreTitre(st, titreBarre), '']
   L.push(...wrap(n.titre, LARGEUR, '  ').map(st.gras))
+  const genre = n.produit ? genreDe(n.titre) : null
+  if (genre) L.push('', ...degrade(dessin(genre), st, 0), '')
   L.push('  ' + marqueur(n, st) + st.age(n.age)(` Âge ${age.n} — ${age.titre} (${age.debut} – ${age.fin})`), '')
   L.push(...wrap(n.texte, LARGEUR, '  '))
   if (n.source) L.push('', ...wrap('Source : ' + n.source, LARGEUR, '  ').map(st.pale))
@@ -331,6 +370,7 @@ export function notice(c: Contenu, ctx: Ctx, n: Notice): string {
   const prec = c.notices[i - 1]
   const suiv = c.notices[i + 1]
   L.push('', section(st, 'NAVIGUER'), '')
+  if (genre) L.push('  ' + st.pale('▶  ') + st.lime(`curl -sLN "${ctx.base}/frise/${n.id}?anim"`))
   if (prec) L.push('  ' + st.pale('←  ') + st.lime(`curl -sL ${ctx.base}/frise/${prec.id}`))
   if (suiv) L.push('  ' + st.pale('→  ') + st.lime(`curl -sL ${ctx.base}/frise/${suiv.id}`))
   L.push('  ' + st.pale('↑  ') + st.lime(`curl -sL ${ctx.base}/frise`))
@@ -411,6 +451,18 @@ export function epingle(c: Contenu, ctx: Ctx, n: Notice, actif: boolean): string
   L.push('  ' + st.pale('Visible aussi sur le site : ') + `${ctx.base}/frise#${n.id}`)
   L.push('  ' + st.pale('Classement : ') + st.lime(`curl -sL ${ctx.base}/top`))
   L.push('  ' + st.pale(actif ? 'Même commande = retirer votre épingle (interrupteur).' : 'Même commande = épingler à nouveau (interrupteur).'))
+  return sortie(L)
+}
+
+export function credits(liste: Credit[], ctx: Ctx): string {
+  const st = style(ctx.couleur)
+  const L: string[] = [barreTitre(st, 'CRÉDITS IMAGES'), '']
+  for (const i of liste) {
+    L.push(...wrap(`${i.year} · ${i.title}`, LARGEUR, '  ').map(st.gras))
+    L.push(...wrap(`${i.credit} · ${i.license}`, LARGEUR, '    ').map(st.pale))
+  }
+  L.push('', '  Visuels Decathlon / Van Rysel : usage limité au cadre du défi.')
+  L.push('  ' + st.pale('Liens vers les sources (version web) :'), '  ' + st.lime(`${ctx.base}/credits`))
   return sortie(L)
 }
 

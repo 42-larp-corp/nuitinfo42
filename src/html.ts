@@ -2,6 +2,7 @@
 // Les pages sont fabriquées à partir des mêmes données que l'écran terminal (donnees.ts).
 import { commandes, noticesDeLAge } from './donnees'
 import type { Age, Contenu, Notice, Produit } from './donnees'
+import type { Credit, Image } from './images'
 
 export const esc = (t: unknown): string =>
   String(t ?? '')
@@ -19,7 +20,7 @@ function layout(c: Contenu, base: string, titre: string, courant: Page | '', cor
   const lien = (href: string, nom: string, page: Page) =>
     `<a href="${href}"${courant === page ? ' aria-current="page"' : ''}>${nom}</a>`
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titre)} — ${esc(c.site.nom)}</title><meta name="description" content="${esc(c.site.sousTitre)}."><link rel="icon" href="data:,"><link rel="stylesheet" href="/style.css"></head><body><a class="skip" href="#main">Aller au contenu</a><header class="top"><a class="brand" href="/"><span>H</span>${esc(c.site.nom)}</a><nav aria-label="Navigation principale">${lien('/', 'Accueil', 'accueil')}${lien('/frise', 'Frise', 'frise')}${lien('/ages', 'Les 3 âges', 'ages')}</nav></header><main id="main">
-${corps}</main><footer><span>${esc(c.site.pied)}</span><span class="mono">${esc(cmd.replace('{base}', base))}</span></footer>${script}</body></html>`
+${corps}</main><footer><span>${esc(c.site.pied)} <a href="/credits">Crédits images</a></span><span class="mono">${esc(cmd.replace('{base}', base))}</span></footer>${script}</body></html>`
 }
 
 // ---------------------------------------------------------------
@@ -69,17 +70,24 @@ function ficheProduit(p: Produit): string {
   return `<details class="fiche"><summary>Fiche produit${p.brandLabel ? ` · ${esc(p.brandLabel)}` : ''}</summary>${note}${atouts ? `<dl>${atouts}</dl>` : ''}${couleurs ? `<ul class="pastilles">${couleurs}</ul>` : ''}${entretien ? `<ul>${entretien}</ul>` : ''}</details>`
 }
 
-function carte(n: Notice, votes: Record<string, number>, mes: string[]): string {
+// Visuels à montrer en entier (schémas, captures, produits) plutôt que recadrés
+const ENTIERES = ['crispr', 'alexnet', 'transformer', 'alphafold', 'chatgpt', 'velo', 'chaussettes']
+
+function figure(n: Notice, i: Image): string {
+  return `<figure class="visuel${ENTIERES.includes(n.id) ? ' entier' : ''}"><img src="${esc(i.image)}" alt="${esc(i.alt)}" width="${i.width}" height="${i.height}" loading="lazy" decoding="async"><figcaption><a href="/credits#${esc(i.slug)}">© ${esc(i.credit)}</a></figcaption></figure>`
+}
+
+function carte(n: Notice, votes: Record<string, number>, mes: string[], image?: Image): string {
   const mien = mes.includes(n.id)
   const libelle = n.type === 'reel' ? '' : LIBELLE[n.type]
   const tag = `<span class="tag${n.type === 'fiction' ? ' fic' : n.type === 'produit' ? ' prod' : ''}">${esc(libelle || `Âge ${n.age}`)}</span>`
   const classes = `ev a${n.age}${n.type === 'fiction' ? ' fic' : ''}${n.type === 'produit' ? ' prod' : ''}`
-  return `<li class="${classes}" id="${esc(n.id)}" style="--c:var(--a${n.age})"><div class="yr"><time>${n.annee}</time></div><article>${tag}<h3>${esc(n.titre)}</h3><p>${esc(n.texte)}</p>${n.source ? `<p class="src"><b>Source :</b> ${esc(n.source)}</p>` : ''}${n.produit ? ficheProduit(n.produit) : ''}<form class="epingle" method="post" action="/frise/${esc(n.id)}"><button type="submit" aria-pressed="${mien}" data-id="${esc(n.id)}" aria-label="Épingler : ${esc(n.titre)}"><span data-etoile="${esc(n.id)}">${mien ? '★ Épinglé' : '☆ Épingler'}</span> <span data-votes="${esc(n.id)}">${votes[n.id] ?? 0}</span></button></form></article></li>`
+  return `<li class="${classes}" id="${esc(n.id)}" style="--c:var(--a${n.age})"><div class="yr"><time>${n.annee}</time></div><article${image ? ' class="illustre"' : ''}><div class="contenu">${tag}<h3>${esc(n.titre)}</h3><p>${esc(n.texte)}</p>${n.source ? `<p class="src"><b>Source :</b> ${esc(n.source)}</p>` : ''}${n.produit ? ficheProduit(n.produit) : ''}<form class="epingle" method="post" action="/frise/${esc(n.id)}"><button type="submit" aria-pressed="${mien}" data-id="${esc(n.id)}" aria-label="Épingler : ${esc(n.titre)}"><span data-etoile="${esc(n.id)}">${mien ? '★ Épinglé' : '☆ Épingler'}</span> <span data-votes="${esc(n.id)}">${votes[n.id] ?? 0}</span></button></form></div>${image ? figure(n, image) : ''}</article></li>`
 }
 
 const SCRIPT_VOTES = `<script>(function(){var maj=function(d){var v=d.votes||{},m=d.mes||[];document.querySelectorAll('[data-votes]').forEach(function(e){e.textContent=v[e.dataset.votes]||0});document.querySelectorAll('button[data-id]').forEach(function(b){var on=m.indexOf(b.dataset.id)>=0;b.setAttribute('aria-pressed',on);b.querySelector('[data-etoile]').textContent=on?'★ Épinglé':'☆ Épingler'})};var rafraichir=function(){fetch('/api/votes').then(function(r){return r.json()}).then(maj).catch(function(){})};document.addEventListener('submit',function(e){var f=e.target;if(!f.classList||!f.classList.contains('epingle'))return;e.preventDefault();fetch(f.action,{method:'POST',headers:{Accept:'application/json'}}).then(function(r){return r.json()}).then(rafraichir).catch(function(){f.submit()})});setInterval(function(){if(!document.hidden)rafraichir()},5000)})()</script>`
 
-export function frise(c: Contenu, base: string, votes: Record<string, number>, mes: string[]): string {
+export function frise(c: Contenu, base: string, votes: Record<string, number>, mes: string[], images: Record<string, Image>): string {
   const debut = c.ages[0]!.debut
   const fin = c.ages[c.ages.length - 1]!.fin
   const filtres =
@@ -88,13 +96,13 @@ export function frise(c: Contenu, base: string, votes: Record<string, number>, m
     `<input type="radio" name="age" id="f4"><label for="f4">Produits Decathlon</label>`
   const corps = `<div class="page-head"><h1>La frise <em>${debut} – ${fin}</em></h1><p>Les repères jusqu’en 2024 sont réels et sourcés. Les notices marquées <span class="tag" style="color:#fff">Fiction</span> sont des scénarios imaginés pour l’exposition, pas des prévisions. Les notices <span class="tag" style="color:#fff">Produit Decathlon</span> viennent du catalogue 2026 (dossier data/).</p></div>
 <section><div class="tl"><fieldset class="filters"><legend>Filtrer</legend>${filtres}</fieldset>
-<ol class="events">${c.notices.map((n) => carte(n, votes, mes)).join('')}</ol></div></section>`
+<ol class="events">${c.notices.map((n) => carte(n, votes, mes, images[n.id])).join('')}</ol></div></section>`
   return layout(c, base, 'Frise', 'frise', corps, 'curl -sL {base}/frise', SCRIPT_VOTES)
 }
 
-export function notice(c: Contenu, base: string, votes: Record<string, number>, mes: string[], n: Notice): string {
+export function notice(c: Contenu, base: string, votes: Record<string, number>, mes: string[], n: Notice, images: Record<string, Image>): string {
   const corps = `<div class="page-head"><h1>${esc(n.titre)}</h1></div>
-<section><p class="crumbs"><a href="/frise">← Retour à la frise</a></p><ol class="events">${carte(n, votes, mes)}</ol></section>`
+<section><p class="crumbs"><a href="/frise">← Retour à la frise</a></p><ol class="events">${carte(n, votes, mes, images[n.id])}</ol></section>`
   return layout(c, base, n.titre, 'frise', corps, `curl -sL {base}/frise/${n.id}`, SCRIPT_VOTES)
 }
 
@@ -111,6 +119,18 @@ export function ages(c: Contenu, base: string): string {
   const corps = `<div class="page-head"><h1>Trois âges, <em>une même question.</em></h1><p>Que fait-on des machines que l’on construit ? Chaque âge répond à sa manière.</p></div>
 ${c.ages.map((a) => blocAge(c, a)).join('')}`
   return layout(c, base, 'Les 3 âges', 'ages', corps, 'curl -sL {base}/ages')
+}
+
+export function credits(c: Contenu, base: string, liste: Credit[]): string {
+  const lignes = liste
+    .map(
+      (i) =>
+        `<li id="${esc(i.slug)}"><b>${i.year} · ${esc(i.title)}</b><br>Auteur : ${esc(i.credit)} · Licence : ${esc(i.license)} · <a href="${esc(i.source)}" rel="noopener">Source</a></li>`,
+    )
+    .join('')
+  const corps = `<div class="page-head"><h1>Crédits <em>images.</em></h1><p>Images redimensionnées (1200 px au maximum), converties en WebP, parfois recadrées et fondues sur leur bord gauche. Les visuels Decathlon / Van Rysel sont utilisés dans le seul cadre du défi.</p></div>
+<section><ul class="credits">${lignes}</ul></section>`
+  return layout(c, base, 'Crédits images', '', corps, 'curl -sL {base}/credits')
 }
 
 export function introuvable(c: Contenu, base: string): string {

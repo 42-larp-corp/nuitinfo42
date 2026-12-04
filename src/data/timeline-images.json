@@ -1,0 +1,162 @@
+[
+  {
+    "year": 2007,
+    "title": "Le premier iPhone",
+    "slug": "premier-iphone-2007",
+    "image": "/images/timeline/premier-iphone-2007.webp",
+    "alt": "Le premier iPhone présenté par Apple au Macworld 2007",
+    "credit": "ArnoldReinhold",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:First_iPhone_Macworld_2007_DSCF1286.agr.jpg"
+  },
+  {
+    "year": 2008,
+    "title": "Le LHC démarre",
+    "slug": "lhc-cern-2008",
+    "image": "/images/timeline/lhc-cern-2008.webp",
+    "alt": "Vue intérieure du tunnel du Grand collisionneur de hadrons du CERN",
+    "credit": "Maximilien Brice / CERN",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Views_of_the_LHC_tunnel_sector_3-4,_tirage_2.jpg"
+  },
+  {
+    "year": 2012,
+    "title": "CRISPR-Cas9",
+    "slug": "crispr-cas9-2012",
+    "image": "/images/timeline/crispr-cas9-2012.webp",
+    "alt": "Schéma du mécanisme CRISPR-Cas9 de modification de l'ADN",
+    "credit": "Kaidor",
+    "license": "Domaine public",
+    "source": "https://commons.wikimedia.org/wiki/File:CRISPR_overview_-_en.svg"
+  },
+  {
+    "year": 2012,
+    "title": "AlexNet gagne ImageNet",
+    "slug": "alexnet-imagenet-2012",
+    "image": "/images/timeline/alexnet-imagenet-2012.webp",
+    "alt": "Schéma de l'architecture du réseau de neurones AlexNet",
+    "credit": "Zhang, Lipton, Li et Smola",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AlexNet_block_diagram.svg"
+  },
+  {
+    "year": 2016,
+    "title": "AlphaGo bat Lee Sedol",
+    "slug": "alphago-2016",
+    "image": "/images/timeline/alphago-2016.webp",
+    "alt": "Rack de serveurs d'AlphaGo, l'IA qui a battu Lee Sedol au jeu de go",
+    "credit": "Immigrant laborer",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:AlphaGo_computer_rack.jpg"
+  },
+  {
+    "year": 2017,
+    "title": "L'architecture Transformer",
+    "slug": "transformer-2017",
+    "image": "/images/timeline/transformer-2017.webp",
+    "alt": "Schéma de l'architecture Transformer utilisée par les grands modèles de langage",
+    "credit": "dvgodoy",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png"
+  },
+  {
+    "year": 2020,
+    "title": "AlphaFold prédit les protéines",
+    "slug": "alphafold-2020",
+    "image": "/images/timeline/alphafold-2020.webp",
+    "alt": "Structure d'une protéine prédite par AlphaFold 2 comparée à sa structure expérimentale",
+    "credit": "John Jumper et al.",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:AlphaFold_2.png"
+  },
+  {
+    "year": 2022,
+    "title": "ChatGPT ouvre l'IA au grand public",
+    "slug": "chatgpt-2022",
+    "image": "/images/timeline/chatgpt-2022.webp",
+    "alt": "Capture d'écran de l'interface de ChatGPT, le chatbot qui a démocratisé l'IA générative",
+    "credit": "ChatGPT",
+    "license": "Domaine public",
+    "source": "https://commons.wikimedia.org/wiki/File:ChatGPT_hallucination.png"
+  },
+  {
+    "year": 2024,
+    "title": "Un Nobel pour l'IA en chimie",
+    "slug": "nobel-chimie-ia-2024",
+    "image": "/images/timeline/nobel-chimie-ia-2024.webp",
+    "alt": "David Baker, Demis Hassabis et John Jumper, lauréats du prix Nobel de chimie 2024",
+    "credit": "Jennifer 8. Lee",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Baker,_Demis_Hassabis,_and_John_Jumper_at_2024_Nobel_Prize_Conference.jpg"
+  },
+  {
+    "year": 2026,
+    "title": "Chaussettes de sport hautes RS 100",
+    "slug": "chaussettes-decathlon-rs100",
+    "image": "/images/timeline/chaussettes-decathlon-rs100.webp",
+    "alt": "Chaussettes de sport hautes RS 100 de Decathlon en lot de trois",
+    "credit": "Decathlon",
+    "license": "Visuel officiel Decathlon — usage éditorial",
+    "source": "https://www.decathlon.fr/p/chaussettes-de-sport-hautes-rs-100-noir-lot-de-3/300219/c1m962376"
+  },
+  {
+    "year": 2026,
+    "title": "Vélo gravel SRAM Apex 1x12v GRVL AF Beige",
+    "slug": "velo-gravel-van-rysel",
+    "image": "/images/timeline/velo-gravel-van-rysel.webp",
+    "alt": "Vélo gravel SRAM Apex 1x12v GRVL AF beige de Van Rysel",
+    "credit": "Decathlon / Van Rysel",
+    "license": "Visuel officiel Decathlon — usage éditorial",
+    "source": "https://www.decathlon.fr/p/velo-gravel-sram-apex-1x12v-grvl-af-beige/342976/c296m8766974"
+  },
+  {
+    "year": 2029,
+    "title": "L'assistant médical de village",
+    "slug": "assistant-medical-village-2029",
+    "image": "/images/timeline/assistant-medical-village-2029.webp",
+    "alt": "Un médecin réalise une téléconsultation avec un patient à distance",
+    "credit": "Ceibos",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Doctor_attending_by_teleconsultation.jpg"
+  },
+  {
+    "year": 2033,
+    "title": "Le réseau électrique qui s'ajuste",
+    "slug": "reseau-electrique-intelligent-2033",
+    "image": "/images/timeline/reseau-electrique-intelligent-2033.webp",
+    "alt": "Lignes à haute tension d'un réseau électrique intelligent",
+    "credit": "Jonathan Thacker",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:End_of_line_of_T_pylons_(geograph_4456721).jpg"
+  },
+  {
+    "year": 2038,
+    "title": "L'école sur mesure",
+    "slug": "ecole-sur-mesure-2038",
+    "image": "/images/timeline/ecole-sur-mesure-2038.webp",
+    "alt": "Salle de classe numérique équipée de postes informatiques",
+    "credit": "Wikideas1",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Digital_carrel_classroom.webp"
+  },
+  {
+    "year": 2042,
+    "title": "Les modèles ouverts et auditables",
+    "slug": "modeles-ouverts-auditables-2042",
+    "image": "/images/timeline/modeles-ouverts-auditables-2042.webp",
+    "alt": "Deux développeurs relisent ensemble du code, illustration de l'auditabilité des modèles ouverts",
+    "credit": "Vajrapani666",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pair_Programming_3.jpg"
+  },
+  {
+    "year": 2046,
+    "title": "Le carnet de savoirs commun",
+    "slug": "carnet-savoirs-commun-2046",
+    "image": "/images/timeline/carnet-savoirs-commun-2046.webp",
+    "alt": "Rayonnages de livres dans une bibliothèque publique",
+    "credit": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fukuchiyama_Public_Library_2F_ac_(5).jpg"
+  }
+]

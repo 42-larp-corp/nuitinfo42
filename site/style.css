@@ -58,7 +58,8 @@ footer{padding:2rem 6vw;font-size:.8rem;color:var(--muted);display:flex;justify-
 .tl:has(#f4:checked) .ev:not(.prod){display:none}
 .epingle{margin:1rem 0 0}
 .epingle button{font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;background:transparent;color:var(--ink);border:2px solid var(--ink);border-radius:99px;padding:.3rem .9rem}
-.epingle button:hover{background:var(--ink);color:#fff}
+.epingle button:hover{background:#e6e8e4}
+.epingle button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .fiche{margin-top:1rem;border-top:1px solid var(--line);padding-top:.8rem;font-size:.9rem}
 .fiche summary{cursor:pointer;font-weight:800}
 .fiche dl{display:grid;gap:.6rem;margin:.8rem 0}.fiche dt{font-weight:600}.fiche dd{margin:0;color:var(--muted)}
@@ -70,3 +71,13 @@ footer{padding:2rem 6vw;font-size:.8rem;color:var(--muted);display:flex;justify-
 .tag.prod{background:#0082c3;color:#fff;border-color:#0082c3}
 .ev.prod:before{border-color:#0082c3}
 .ev.prod .fiche summary{color:#0082c3}
+
+/* Image à droite des cartes de la frise, effacée net vers la gauche */
+.ev article.illustre{display:grid;grid-template-columns:minmax(0,1fr) 40%;padding:0}
+.illustre .contenu{padding:1.3rem 1.5rem}
+.visuel{position:relative;margin:0;min-height:15rem;overflow:hidden}
+.visuel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent 4%,#000 34%);mask-image:linear-gradient(to right,transparent 4%,#000 34%)}
+.visuel.entier img{object-fit:contain;object-position:right center}
+.visuel figcaption{position:absolute;right:0;bottom:0;padding:0 .5rem;font-size:.68rem;background:#fffd;color:var(--muted)}
+.credits{padding-left:1.1rem}.credits li{margin-bottom:1rem;overflow-wrap:anywhere}
+@media(max-width:800px){.ev article.illustre{grid-template-columns:1fr}.visuel{min-height:13rem}.visuel img{-webkit-mask-image:none;mask-image:none}.visuel.entier img{object-position:center}}

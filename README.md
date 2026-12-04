@@ -76,6 +76,15 @@ L'action `POST .../avis` modifie l'état : la note apparaît dans `/velo/avis` c
 en JSON (`-H 'Content-Type: application/json' -d '{"note":5}'`) ou avec juste `-d 5`.
 Les notes sont gardées en mémoire et recopiées dans `/tmp/equipe42-etat.json` (variable `ETAT_FILE`).
 
+## Images de la frise
+
+```bash
+bun add -d sharp && node scripts/fetch-images.mjs
+```
+
+Le script remplit `public/images/timeline/` et `src/data/timeline-image-sizes.json`. Une carte
+n'affiche une image que si son fichier est présent. Crédits : `/credits` et `docs/CREDITS.md`.
+
 ## API
 
 - `GET /api/status`
