@@ -1,1 +1,66 @@
-{}
+{
+  "premier-iphone-2007": {
+    "width": 1200,
+    "height": 900
+  },
+  "lhc-cern-2008": {
+    "width": 1200,
+    "height": 799
+  },
+  "crispr-cas9-2012": {
+    "width": 1200,
+    "height": 1235
+  },
+  "alexnet-imagenet-2012": {
+    "width": 500,
+    "height": 746
+  },
+  "alphago-2016": {
+    "width": 1200,
+    "height": 904
+  },
+  "transformer-2017": {
+    "width": 1200,
+    "height": 1262
+  },
+  "alphafold-2020": {
+    "width": 1200,
+    "height": 769
+  },
+  "chatgpt-2022": {
+    "width": 901,
+    "height": 463
+  },
+  "nobel-chimie-ia-2024": {
+    "width": 1200,
+    "height": 707
+  },
+  "chaussettes-decathlon-rs100": {
+    "width": 1200,
+    "height": 1200
+  },
+  "velo-gravel-van-rysel": {
+    "width": 1200,
+    "height": 1200
+  },
+  "assistant-medical-village-2029": {
+    "width": 1200,
+    "height": 675
+  },
+  "reseau-electrique-intelligent-2033": {
+    "width": 1024,
+    "height": 768
+  },
+  "ecole-sur-mesure-2038": {
+    "width": 1200,
+    "height": 776
+  },
+  "modeles-ouverts-auditables-2042": {
+    "width": 1200,
+    "height": 900
+  },
+  "carnet-savoirs-commun-2046": {
+    "width": 1200,
+    "height": 798
+  }
+}
